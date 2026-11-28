@@ -1,0 +1,9 @@
+const ts=require('typescript'),fs=require('fs'),path=require('path'),crypto=require('crypto');
+const input=process.argv[2],root=process.argv[3],s=fs.readFileSync(input,'utf8');const f=ts.createSourceFile('core.js',s,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS);if(f.parseDiagnostics.length)throw Error('parse failure');
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');const entries=[];let pos=0,seq=0,staticBytes=0;
+function write(a,b,kind,name){if(a===b)return;const data=Buffer.from(s.slice(a,b),'utf8');const file=`src/${String(++seq).padStart(3,'0')}-${kind}-${name}.js`;fs.mkdirSync(path.dirname(path.join(root,file)),{recursive:true});fs.writeFileSync(path.join(root,file),data);entries.push({file,kind,bytes:data.length,sha256:hash(data),startLine:f.getLineAndCharacterOfPosition(a).line+1});if(kind==='data')staticBytes+=data.length;}
+for(const n of f.statements){if(!ts.isVariableStatement(n)||n.getWidth(f)<20000)continue;const ds=n.declarationList.declarations;const literals=ds.every(d=>d.initializer&&[ts.SyntaxKind.ObjectLiteralExpression,ts.SyntaxKind.ArrayLiteralExpression,ts.SyntaxKind.StringLiteral].includes(d.initializer.kind));if(!literals)continue;
+ // Only top-level literal-containing declarations are isolated; declaration order and all trivia remain unchanged.
+ const start=n.getFullStart(),end=n.end;write(pos,start,'code','ordered');write(start,end,'data',ds.map(d=>d.name.getText(f)).join('-'));pos=end;
+}
+write(pos,s.length,'code','ordered');const manifest={format:1,source:path.basename(input),sha256:hash(Buffer.from(s)),bytes:Buffer.byteLength(s),topLevelStatements:f.statements.length,staticBytes,entries};fs.writeFileSync(path.join(root,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');console.log(JSON.stringify({segments:entries.length,dataSegments:entries.filter(x=>x.kind==='data').length,staticBytes,totalBytes:manifest.bytes,statements:manifest.topLevelStatements,sha256:manifest.sha256}));

@@ -1,0 +1,11 @@
+# MetStat 21G: exact SHA-256-addressed public assets only.
+# Never overwrite these files in place; publish new names on content changes.
+<IfModule mod_headers.c>
+  <FilesMatch "^(?:metstat_map_ui_v80_1576a5bbe49d\.js|metstat_r5_stage24_restore_v64_e98932af039e\.js|ms17_terrain_71e506801288ddc0\.bin|ms17_wm_mask_f80fe03614816996\.bin|ms19_workspaces_30a26a575e2a00bb\.css|ms20_flood_bb41b0be4c8f8ae7\.js|ms20_warning_math_1693d4e615f2fb29\.js|ms20c_workspace_f1c5ce625138a8ca\.css|ms21_lab_math_cc53967b7cc68b2b\.js|ms21_lab_ui_f32577921e3cfcb9\.js|ms21b_map_layers_03a49fa6b99e9f11\.js|ms21f_logo_df43ccbfc4e60786\.webp|ms_r5_perf_core_1156a588f9938c7e\.js)$">
+    <IfModule mod_expires.c>
+      ExpiresActive Off
+    </IfModule>
+    Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200 || %{REQUEST_STATUS} == 206"
+    Header always set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 304"
+  </FilesMatch>
+</IfModule>

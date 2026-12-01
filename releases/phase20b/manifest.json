@@ -1,0 +1,29 @@
+{
+  "index_sha256": "e4fa7c4a520ed7f86d3bc46ef0ad4015d6bf550046e4d027ae5bac3e749d3136",
+  "active_core": "assets/ms_r5_perf_core_f1145e297e7292c1.js",
+  "dependencies": {
+    "assets/atlas_pack.js": "16a14a63a34c932f29c8052492c228007d12e162890084a7cd74230f39e831de",
+    "assets/map_layers.js": "b32b491c7105f77c7d23767dd8773f37edb9eda480b9067a2ace6f4d616380b8",
+    "assets/metstat_map_ui_r201.css": "b6b8ef2a9ad22a8956f77c9d4cba8e511d4e289faf3598fde0e20cad5e73a306",
+    "assets/metstat_map_ui_v80_1576a5bbe49d.js": "1576a5bbe49d4981a78f31d62a5e90fc62ed76db2ab7aea98b29e8661d1d2349",
+    "assets/metstat_r5_stage21_bilingual.js": "23c96149eb0ac7b5dd15fea0ad30138aa3e902214493b587b1c0c453b074b340",
+    "assets/metstat_r5_stage22_converters.js": "7ca1686bf8449a7c37c3e4b05f165a5defdc83aa1713c612342f9bf516b1e6c2",
+    "assets/metstat_r5_stage24_restore_v64_e98932af039e.js": "e98932af039e5c0fd9aff402d1ec91c2c007ff8b6e63ea435ca743f35741899d",
+    "assets/ms17_terrain_71e506801288ddc0.bin": "71e506801288ddc08a587ed13c91f0b82741b9a9a4375b327a2df26cfb8ad540",
+    "assets/ms17_wm_mask_f80fe03614816996.bin": "f80fe0361481699628ac743c2b9fdd1f578b6e3f4a154fef4d3a500af47aff29",
+    "assets/ms19_workspaces_30a26a575e2a00bb.css": "30a26a575e2a00bb8b65ea3c9bb99e25417d8455fcc8532d16d821603d6a1ad3",
+    "assets/ms19b_workspace_60a12d58c6786603.css": "60a12d58c67866030c12396be04754c2325ee537d9bef70c622e2f2a42f46516",
+    "assets/ms20_flood_bb41b0be4c8f8ae7.js": "bb41b0be4c8f8ae7b4a969d6ddfedcd30bdc1e940ea68658c02fee5b8405eee0",
+    "assets/ms20_warning_math_1693d4e615f2fb29.js": "1693d4e615f2fb295f91a7ff6fa8f1def4b850e79bc2ab437f47b15f69dd383a",
+    "assets/ms_r5_perf_core_f1145e297e7292c1.js": "f1145e297e7292c19c2fe1d1f0faef558ad795a476cf3683dec73b15661be344",
+    "assets/ms_r5_perf_lab_f2c40984e011ab74.js": "f2c40984e011ab741f7479f8b321b4317a8ddaa4a1f04da9efe50c80b19ff498",
+    "assets/terrain_dem.js": "4bdb9de6b169f72bed5070922b0a528b24f5b7134934c9aaf24d3e848e05dd2e",
+    "assets/tt_me_overlay.js": "dccfabba1db7f1f083379911f7703674b4a444b9c7fc356bac7a36ea36520b57",
+    "assets/wu_zoom_overlays.js": "2bfeb888fd3cd81e208bf23ae82bb53098ff0a0413f494d5ab688f7d4dafb64d"
+  },
+  "missing": [],
+  "hash_name_mismatch": [],
+  "rollback_dependencies_missing": [],
+  "automatic_delete": false,
+  "scope": "static literal references only; nested archives, server-generated paths and live clients not verified"
+}

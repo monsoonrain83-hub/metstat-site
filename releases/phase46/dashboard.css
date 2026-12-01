@@ -1,0 +1,27 @@
+/* MetStat admin dashboard: isolated layout and login presentation. */
+.ms46-admin{--ink:#17243c;--accent:#1762b1;--line:#dce4ee;--bg:#f0f5fb;min-height:100vh}
+.ms46-admin [hidden]{display:none!important}
+.ms46-admin :focus-visible{outline:3px solid #2179ca;outline-offset:3px}
+.ms46-top{position:sticky;top:0;z-index:4;background:#fff;border-bottom:1px solid var(--line);box-shadow:none;padding:12px 24px}
+.ms46-top strong{font-size:18px}.ms46-top nav{flex-wrap:wrap}
+.ms46-workspace{display:grid;grid-template-columns:224px minmax(0,1fr);gap:24px;max-width:1600px;margin:0 auto;padding:24px;align-items:start}
+.ms46-side{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px;position:sticky;top:94px;overflow:visible}
+.ms46-side-title{font-size:12px;color:#53677d;padding:6px 10px 12px;font-weight:700}
+.ms46-side button{text-align:start;white-space:normal;margin:0;padding:12px;border:1px solid transparent;background:transparent;min-height:44px}
+.ms46-side button.active{background:#e7f1fc;border-color:#b9d7f4;color:#16477e;font-weight:700;border-inline-start:3px solid #1762b1}
+.ms46-main.shell{max-width:none;width:100%;min-width:0;padding:0;margin:0}
+.ms46-main .tiles article{border-radius:16px;padding:20px;border-block-start:3px solid #2278c5}
+.ms46-main .panel{border-radius:16px;padding:22px;margin-top:18px}
+.ms46-login-scene{min-height:100vh;display:grid;place-items:center;padding:32px 16px;background:radial-gradient(ellipse at 10% 10%,#215d9d55,transparent 52%),radial-gradient(ellipse at 90% 95%,#1685a855,transparent 55%),#08182d;color:#fff}
+.ms46-login-card{width:min(820px,100%);display:grid;grid-template-columns:1fr 1.1fr;border:1px solid #8fb8e05c;border-radius:24px;overflow:hidden;box-shadow:0 25px 80px #0006;background:#112943}
+.ms46-login-brand{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:44px 22px;background:linear-gradient(140deg,#195b98,#102e50);overflow:hidden}
+.ms46-brand-mark{display:grid;place-items:center;background:#e5f1fc;color:#154d82;border-radius:16px;width:64px;height:64px;font:bold 34px Arial,sans-serif;box-shadow:0 8px 30px #061e3c66}
+.ms46-login-brand h1{font:700 32px Arial,sans-serif;margin:20px 0 4px;letter-spacing:1px}.ms46-login-brand p{margin:0;color:#e0efff}
+.ms46-circuit{position:absolute;inset:auto 0 0;width:100%;height:auto;opacity:.22;color:#8bd9ff;z-index:-1;pointer-events:none}
+.ms46-login-form{padding:44px 36px;background:linear-gradient(135deg,#122c48,#10233b);color:#f2f7ff}
+.ms46-login-form h2{margin:0 0 8px;font-size:26px}.ms46-login-form p{color:#d4e4f5;margin:8px 0 20px}.ms46-login-form a{color:#a9dbff}
+.ms46-login-form input:not([type=hidden]){background:#eaf3ff12;border:1px solid #82a9d0;color:#fff;max-width:none;min-height:48px;padding:12px;border-radius:12px;direction:ltr}
+.ms46-login-submit{width:100%;border-radius:28px;background:linear-gradient(100deg,#1a69b5,#155394);min-height:48px;font-weight:700;margin-top:18px;color:white}
+.ms46-login-error{border:1px solid #ffb1a9;background:#732a36;color:#fff!important;padding:8px 12px;border-radius:10px}
+@media(max-width:800px){.ms46-workspace{display:block;padding:12px}.ms46-side{position:static;flex-direction:row;overflow-x:auto;margin-bottom:14px;white-space:nowrap;padding:8px}.ms46-side-title{display:none}.ms46-side button{white-space:nowrap;flex:none}.ms46-top{position:static;padding:12px}.ms46-main .panel{padding:14px}.ms46-main .tiles article{padding:12px}}
+@media(max-width:560px){.ms46-login-card{grid-template-columns:1fr}.ms46-login-brand{padding:24px}.ms46-brand-mark{width:48px;height:48px;font-size:24px}.ms46-login-brand h1{font-size:24px;margin:10px 0}.ms46-login-form{padding:26px 22px}.ms46-login-scene{padding:16px}}

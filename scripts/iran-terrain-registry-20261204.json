@@ -1,0 +1,3028 @@
+{
+  "script": "/assets/ms_world_iran_terrain_f60bac5c2f958ac3.js",
+  "script_sha256": "f60bac5c2f958ac34ed93cd0e62cc219d5e87e1bee619016b5b9745ad1ea3845",
+  "index_sha256": "a9edcbcfb7f32bf7b45d2e62601afbe785b03a56034b4450314f28391bbf66ef",
+  "pilots": {
+    "arpegew|world|pacc|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120412-c64782538aabad12.webp",
+      "bytes": 11596,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "f4b753c8eb9ee6a6e4428d2729bb7d8821edf78823ec188764cd42b6d8510295",
+      "native": "c2b1897b883a9101d6338275e48aaefc8aa4837ed7a98113cacb026b4d2e9fbf",
+      "digest": "c64782538aabad128ba919ce7981c7654b27c31e55ecc05bb0b3065158eaee2c",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120418-9cb0d43673464401.webp",
+      "bytes": 14652,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "5823475cd3794120f6fcb90a54c532dd48df551c8364357af870fd0b378ec238",
+      "native": "2b744923f5bca8c3e66f79e4477e1352e4402164f365f1b1150838c8e8b76f1e",
+      "digest": "9cb0d4367346440106736011b5b8ff68dd0469e709d5b68c1be20d96765910e0",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120500": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120500-6429e15b116a87b7.webp",
+      "bytes": 15496,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "40cd173d59e2ec51c1cfed50a8a92592f8fb718533cb42d5668ce3376e0ad241",
+      "native": "3cac8b83c27de10d9647068c91bc80bd30ace7938b89dc3dc4bbc36aaec773f3",
+      "digest": "6429e15b116a87b7149fff4548e451dfbdbeebdf74881b82e5faf7c2e748a5a1",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120506-4c275a4323acba67.webp",
+      "bytes": 16000,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "59c6ec77276b569311d41f95e1b2453282dc44ed1892f22fd0a940410a7824bb",
+      "native": "6b5c6f9e37162bcb9e4a700b558ea49b0dbec81fecb920f5a71dc9d4fb98c875",
+      "digest": "4c275a4323acba672ad0886e43752d7fe3a8af9d3e2a3204701302f2289a9ab4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120512": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120512-9ac4698b32a5e542.webp",
+      "bytes": 16566,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "158fbb6ecdf99bd3ab388557a875b402fe0da36ca68edff41b4c766354bcc0b5",
+      "native": "2dead695be6a8b316580d9741b8e82ba16d74e3c5481d2149d80cb3daab0a727",
+      "digest": "9ac4698b32a5e542a325f59a42d45f639a96ed555846b9c662f40e65d2e83dd0",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120518": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120518-45c24b6cf07cfd45.webp",
+      "bytes": 17586,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "a061b826626be7d33b9a9ffce3222324446363b3664e08dae4e57fe535b55591",
+      "native": "9a87326228ae2e5fa41fa588a65cd4863f00fbdb315197f365b0f06b3e366881",
+      "digest": "45c24b6cf07cfd451ffeddd501379b5aa1f0cfad8b66ca3d71cb49c339010fb6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120600": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120600-f612e6b48cd30d72.webp",
+      "bytes": 18320,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "2c901af568c26993c90ff8dfd0160ae94d8d582eda6d024fb5b3ba886fd11f66",
+      "native": "eef72907359ff09d90f9edf3a3c15013bf75dfad5272083b5e81e46b22cb5732",
+      "digest": "f612e6b48cd30d721c90a3d7efcd514c545e9459a6774a1080d12bc97dd01f16",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120606": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120606-ee8e1e8b767a3ada.webp",
+      "bytes": 18086,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "cd5ae91a287493016a564450d6079b5509232f7710163a6dd459d0a0a49cd578",
+      "native": "a4f048277aafdf0b0fa3fece0f232c4241b56120edbf70760bf7ecd7a18a9353",
+      "digest": "ee8e1e8b767a3ada774dc412b7bf6aa2e7f4e9e830ffd5f9570763e32538fe14",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120612": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120612-47305db3cccc1ede.webp",
+      "bytes": 19098,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "66b073e619a3f2e63353325ea25549dcb6292903ef9a6bde0b532fa858683336",
+      "native": "97619b2693d23b66bd68a2dd68e9dfd978cd1c710b2b3e38fc1c652c5aa4823c",
+      "digest": "47305db3cccc1edeb8cc95596a9e9c095ff9a327193fba4ec00ebbeebbccb65c",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120618": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120618-aea436e39a278e3f.webp",
+      "bytes": 20682,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "02bf3a620a4c8fc0bff5215d8991ccc3f406a1b2924b4df68a90bbdc12a04c89",
+      "native": "0d6269ab5323018564734d87d9f4bb10f6f72243f360f18acae4e90f118d7134",
+      "digest": "aea436e39a278e3f6d10352a420df3d6455d48bb8629a28ac73cbcabe96a44b6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120700": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120700-b0467571d82446c6.webp",
+      "bytes": 22156,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "fd118fd00ce43263b3d7a64792414e5996571fb97844ab132513ee213a7fb92a",
+      "native": "d509cdd6296901114dff6c869ddcff15186b2a4f661bb9be1816eec5dc5b6408",
+      "digest": "b0467571d82446c6913b1a40720f30ab8ede3b0eddb3ff9c5cd39713d3115f00",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120706": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120706-ad9bb29fc28a5fc7.webp",
+      "bytes": 23696,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "2e6f859c691869b4c10cf6776481c99881c98614996eb1fe51be9f8a13f20d94",
+      "native": "8202d40241f293fdf93605edea3b983823ac2d4fe4cf8685bc74d35cdd1d85c6",
+      "digest": "ad9bb29fc28a5fc74479b0b2130bc40016a459847e77c97d84fa4672d750bbad",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120712": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120712-557904e9947bc63a.webp",
+      "bytes": 24618,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "bbdac730b9fdb35ab28efd420c5f7cbfa33ee022ffc422303037283e3789341d",
+      "native": "f45ea5e3b8e858fa015395fd4f0c82b482de912ae1a1ee9202e430b5189c0bea",
+      "digest": "557904e9947bc63a61fc7ef25641ef18c591b740565d591c925b8ac66d7e8317",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120718": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120718-186bb087686a060a.webp",
+      "bytes": 25030,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "ad4942a2c2104754c0d479ae177cc29439f96c426fb4946ab139f537e3998476",
+      "native": "c721b0429fe04d497db73fd69d0c037026cd3de4a4a1e679059cb1ac1d89d820",
+      "digest": "186bb087686a060a4185cd89b69524b48905659bbe6278c97ce7fdf4c54c1c4a",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120800": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120800-3a60c7ff6691b266.webp",
+      "bytes": 25242,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8c1433dfde595573e1a17fef2c3bb74edfe7d83e45225df3617b045d74016830",
+      "native": "64a55e0287bcf9b6cc6232f55f64f971a48a9c45bdf19484b2314a97ff94ff87",
+      "digest": "3a60c7ff6691b26695860c0aa59accfbc0f68ca8c6e4b5d1578b61a6fe3708dd",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120806": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120806-3a630e743372de03.webp",
+      "bytes": 25368,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d63f678f4117138af07af330af188b9148302ff2a48838f7611dba0a6ce5fac3",
+      "native": "14391a19d871d2dda3e4b7067cdc4aba7640052a488778e4d23387a71a1e4964",
+      "digest": "3a630e743372de03b6f3b41639078c8998748ace623b4021ac5cc85d670b7d0c",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|pacc|2026120812": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-pacc-2026120812-9df8fce30c02da51.webp",
+      "bytes": 25706,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "2abef4867c2c3d2992ead7309b70d8cd0e7b8469b5d3226e9a70a10fddcceb1d",
+      "native": "760f93df8355a020a025826043b1ec0d7d0f5102c7243c0559138a1aaeae60d9",
+      "digest": "9df8fce30c02da5151e9ee596982603fdbcf4263fe6e424a3260e9167d070e76",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|t2m|2026120406": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-t2m-2026120406-e113158144a85ce0.webp",
+      "bytes": 47064,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9caab4a7daf55e034b9fe473fbe14b680f57630c004b9f1c892fe39c221ecb34",
+      "native": "2af0156dde2c87497646bc402f492147124d6c30b609f2c782f7fdc493303357",
+      "digest": "e113158144a85ce0a7958c785b30a6c789a2985e4a09952d6585495e87e5f6b4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|t2m|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-t2m-2026120412-42a93f1c0da80b85.webp",
+      "bytes": 48556,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "00ea1680f4ca1ded295688d8ad8b52de33bc7b44b30cf0932f1fb0fd717ea96e",
+      "native": "053f3b516ef0807d0bf3e865762fb4bbba6299556aee6f85ec7d1c2e92a76fcd",
+      "digest": "42a93f1c0da80b8542c452f7a3b2f4766fbd4424bb59d89d1c56150e19498b7b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|t2m|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-t2m-2026120418-59036c58abb45160.webp",
+      "bytes": 47688,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "407a0e5b3f77f1fe4f0d9fa8abc907d17d2b8dd153a20d25b296100c772989c1",
+      "native": "160268ef1cd60b9199d20f74565927b3cae337d2a04d0428c9814d341285375c",
+      "digest": "59036c58abb4516039115051a1cd8c6ed0392207fc189159cd90d97ff6a7ecfd",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "arpegew|world|t2m|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/arpege-t2m-2026120506-4f512e20c164d8bf.webp",
+      "bytes": 47730,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3b07796e970fb1ab8814fd410ff36aa31965a05af35f600a58a73340d53e809c",
+      "native": "7768eeace8fe5b5746177988ab9ffc53c15acabe997644b60915a353d026f016",
+      "digest": "4f512e20c164d8bf5227f32ed57390dc026679ed3ffb1c885048f475d14f9d0a",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120506-387fc05333097aaa.webp",
+      "bytes": 13436,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "ab8ee06470f6c9bc30c0ef322927226cc79b87a45b8f47192caa0cee9c97253b",
+      "native": "e4688d50ccafe42a63b9067c88de16f36c31544914d441f42fd8661d1fd8379f",
+      "digest": "387fc05333097aaae96c75b025d8ac5f1062dd10cfdb4ff33b45d6fd2fb50926",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|t2m|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-t2m-2026120506-6300af134602adef.webp",
+      "bytes": 47170,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "46f6690f60baab0cc24fc5e8ac6864e14afbc60237a7638546bfd3f73e391247",
+      "native": "94c2c65ae2ca79f76d814c209f911d9c8b666388c9307e72fa60f1b533b8bc06",
+      "digest": "6300af134602adefc4bb808fbb37113fdf5eff1ba93534ef92ec419ee90f6adf",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120506-24c823220055f321.webp",
+      "bytes": 15550,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "315c4dc592db6abe27a19a08e26eded51faaa07326f2fa49abda5a4f09d54dad",
+      "native": "0551c6d1ebf0b1e8c8dac41c7a041904bcf4fa01c53803980342421afd71cd0a",
+      "digest": "24c823220055f321e56fee81e11ce218931661979527ac9c5c22f4a8a42717d4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|t2m|2026120506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-t2m-2026120506-957f06660ca2e330.webp",
+      "bytes": 47746,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "a15668e3c2b67089f6d2a4ff5972c110b40bdf0b28458e3e9e5a73af7c56d142",
+      "native": "22d62d854d0c6d02d6f56427502a8ad3777cb11d9144a55a9d4b20bb9ad71ea2",
+      "digest": "957f06660ca2e33049784d3117b1d6be2f9c4ce411030edce533d9007334788f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|pacc|2026120412": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-pacc-2026120412-393e43a06f3ff284.webp",
+      "bytes": 10446,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d3b77477dd776830d731bb1ef7b2c789f6b717c06bf0719750dbd82a8459b368",
+      "native": "8682ae961ad153f09f8aaa3186b6b085f4cc2c39952ece198d6df8c3feb8e7ad",
+      "digest": "393e43a06f3ff284d28867f03aa2a3b0655771fd2dc5ac022c00853f479e6f75",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|t2m|2026120412": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-t2m-2026120412-4049d0e1eb5f8db8.webp",
+      "bytes": 47622,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "483893a1e66bfe6ac6effa072c40747014308a90b42f3afb0bca0e7e74062de2",
+      "native": "28ec5fd1a254eaf967c33d14962d5a9d71932b623480e599236bd4c83855f00d",
+      "digest": "4049d0e1eb5f8db8c25a81e92c19856021e1d9bf2251f7bcad67006b29e44d88",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|t2m|2026120406": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-t2m-2026120406-429f7d9fd79295cf.webp",
+      "bytes": 47402,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "128d369a175594725483bca8af748aa693589743d9782ca5b0dce73d430b1550",
+      "native": "6e01c8dfa84d21b844803f2dc0a4e6283cf306d536a576f8268a9f8cc95eeed3",
+      "digest": "429f7d9fd79295cf9a20158f7d53727b9294cf5fdad58203790894c249085a8d",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|t2m|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-t2m-2026120412-cc1eea75e836710a.webp",
+      "bytes": 48586,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "1e50952d5c9a2d6280799547f5e6e390439698ae08311ad52b4efa0007937f2b",
+      "native": "7959c2e3ff8b1ef669707a7fe70daa4f04fe8abe6123d3e1d8e3f6a0d6ba2041",
+      "digest": "cc1eea75e836710a4f4dc86ae83106d3cf2f6fc16bd3192c610cadeb78718e14",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|t2m|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-t2m-2026120418-44b262be75cd2be7.webp",
+      "bytes": 47384,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "0db308d6a16793078ee52e2a0688008b8461d3200adac969687c628991ebe26a",
+      "native": "223be12812d118ff5cf1e10bfc30f53f585bddc97f67e4cc720a9840722acb3e",
+      "digest": "44b262be75cd2be79fcd7c6e240b6ca245410a918dd3b1bd295e2b9ffb8c6939",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120412-4f90ae76efc5bf59.webp",
+      "bytes": 11452,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "34d68cb2a5d4d83e84e637ebeeaad8a6d29a81af6cde312bec4ed2ec8c750a03",
+      "native": "c9aae9904144606f73c65512c5f15d5a3aa76ade2bfab985a980854c5130e5bf",
+      "digest": "4f90ae76efc5bf59bbad6bec7bf677cd5ad43aa4c303a69be3df9a1d1b640042",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120418-9752d6fe0466b289.webp",
+      "bytes": 12572,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "f644f7aa36b9519829e4132c3fd76c4bed081028aa4db7ede5cad86739cc9637",
+      "native": "95971a8fc97412c1a5b61a1e9520614d562a715d8ab7d025dbd8acdbb8dd31ce",
+      "digest": "9752d6fe0466b28956138cb59ba062e6305e2d7fce46431084e4301f13813645",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120500": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120500-19f52396bc7ec263.webp",
+      "bytes": 13154,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "4af3d7c1d24664dc20b817ee3766ec3476cb3f55c7df52d0848ae77d8144896c",
+      "native": "1ee949b76fdc32d507cf16bb13fc551e4a001be0f9e3e979ee69c4d5c86b25fc",
+      "digest": "19f52396bc7ec263f87b0858ad75535a38999a9a20acf176c5163aff433da415",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120512": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120512-21172beac9686049.webp",
+      "bytes": 14066,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "19f1b59b8c184d1a8af59ae41259f2c82c2a779d7b9e95a28e765fa72ea96ba8",
+      "native": "7908752d4e4a2b27c909b0426fd4949380100db4206cb4449345157d8a617451",
+      "digest": "21172beac96860496ae0312f7175681a362eadcba972769ef500d2be050649e7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120518": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120518-38170cd161dde182.webp",
+      "bytes": 14332,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "e3e0df58ac905b2bb0fe1e8ac4c418c8069026044b86e85c5175de2b03b599b1",
+      "native": "f6f078ba3b2d98429f45d74a15f0a6e278f7213acb31262d6265fde4d834588a",
+      "digest": "38170cd161dde182a415a2d106a463c245743d5ff524bb2d0b5aca417847f1b2",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120600": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120600-60cb0bc1bdc25878.webp",
+      "bytes": 14572,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "82f648784e449bf156bd6f00721c687bf68e0892a8d1cd06bb20dfea3f787fed",
+      "native": "f6419d0b47da5a374cae5b7a3c727b5495aee73c905d81b776e6881c0b626e75",
+      "digest": "60cb0bc1bdc25878103f5ee1b18ad1e365b840db6057f9557e6b6694d351ae9f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120606": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120606-d4833a10c7ba8c06.webp",
+      "bytes": 15108,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "5d5673b2ee5d182a9ecaa6a334958a303b3e2ea19ea5b2b284590fb3aec3ec5f",
+      "native": "48b9e06617438571a260f26cd3cfbd2f06ec257bba93c8792749bb89ff1519b3",
+      "digest": "d4833a10c7ba8c0606bdf1049628cba6ac2cb4e4bdb5c24fab6bffe0e757d7cf",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120612": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120612-b009e846e2bd5870.webp",
+      "bytes": 15966,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "36bc770fafe4b6d08291b767c56c072075e33431eeb7b1a467d300294ab8dcdf",
+      "native": "b05eefbb6357c7657f6bbe1076885b409757c49157fe48eacddc917fb7f5261a",
+      "digest": "b009e846e2bd5870224213ff5f6ece7f4f863f7608bdb02225958cca7b6fb416",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120618": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120618-204351866587cbaf.webp",
+      "bytes": 16266,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c286d508137bb727411feb250ce354523ffdc362fcd6b0ed1e7ef53f15e0605a",
+      "native": "5489ce6d8d83650bd03a26c4a5cd072c266b01577d7649d9bba6eab23cef3dd5",
+      "digest": "204351866587cbaf631616dc9af66d3e6505ef9236b90a89b1579f123811941d",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120700": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120700-22c2353fc60480b5.webp",
+      "bytes": 16882,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "810ccdb85a3b27905bf680e9428bd06fe277da7563aa69e8c29fb56193095bb6",
+      "native": "505deaddd09292937128ff8aa18de346385b57c11eae31f5a2c44053a4466965",
+      "digest": "22c2353fc60480b57f5e53cd1f33cc0387fac0b3b5c26296326955d714d24cd7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120706": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120706-fb518cf021451da2.webp",
+      "bytes": 17394,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8de88ea221f4735c058b896bc3ac3b77239f5fe742797d7333d78f4842f4d6cb",
+      "native": "a8869280459468d463dd3c231142cae9f9525564287699d3f93c7a81e4a5fc84",
+      "digest": "fb518cf021451da20b3baf77bf681aa4bac7f45e054a585e805386f1a4b74c38",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120712": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120712-41dc39df93dc4590.webp",
+      "bytes": 18072,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "629ca477c3b2776a80eab2996b6267db765da899b34ee39822578657b77febaf",
+      "native": "3a64de25df2af0d6ad84929898f8133a8aa7fff0ba3cc57403f683ddc1fd290c",
+      "digest": "41dc39df93dc4590fe653ac10e3182218f885a2bc1aa3dc4d1ad419238b2230d",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120718": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120718-63aa84e5349f75e7.webp",
+      "bytes": 18414,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9ff41b841219d14ff7258ab78298691a99cd9a699322da9a246be4e54bc31ff0",
+      "native": "6849ec6bfd814beb991c0ee4858c80c4e984c78a243bf05b1fdd80bfd3a5fdc1",
+      "digest": "63aa84e5349f75e744a04539b5075fd6c557b6d918e83cb33e3a0979bc1b8cc7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120800": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120800-e396f3fa6fcd8543.webp",
+      "bytes": 18478,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c01bf256ecdfd6229256c94a7ff2a42bd0a7d97aeb1b42fae62da797b92f8c15",
+      "native": "ef8e3197b3796cdcecf1870ac8382a14e05744669ba83334919028f1cd0d25e4",
+      "digest": "e396f3fa6fcd85436e9a9b4b25d942f7df19c73c3cab53fea7fea0549d208db3",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120806": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120806-eb0568dbd55ef23f.webp",
+      "bytes": 17602,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3d361a08d30bb93333ebf1097b07acd742f11f9d242b875437a4e207da1a6b6f",
+      "native": "4b8dd906b28fb861741da40192523a2f2a64a37703dde33611041683b2d7887e",
+      "digest": "eb0568dbd55ef23f001873196022d30ce083b4c6c3ca1ef0e9fe5bf1ed68b939",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120812": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120812-efac9a25cc04f3fb.webp",
+      "bytes": 18014,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "15f907df32a8abe4c7e4424608ccc9c352585f49d6358bd81201324038feb7e3",
+      "native": "7d237c90b4f07ae6f1271d23a8b954705a74222f7fb8ee975e60fabaf661edb0",
+      "digest": "efac9a25cc04f3fb570bc0f9749685c10a0bf070a1e6e1c41ce4e20b2fc9d286",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120818": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120818-b673719b8795c518.webp",
+      "bytes": 18850,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "19489a0c826e04958949eaac2cdfc3f15e7c60233c78c6f3fe1c9774237ea0ce",
+      "native": "d97de5f79e232a4ec44ed183d5a4495a4c3bb8bd1914d8d025ed9305ed546b60",
+      "digest": "b673719b8795c5186d55963d3b7ffd41d4b111d48ba5066ee6974d1c0040c093",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120900": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120900-f6f24a20d3178b71.webp",
+      "bytes": 19714,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "7ef09efbbde007b81aaf790fd05e3b9460ca87e905f241302477e78e48a8c20a",
+      "native": "d48cf75fc2ee44ed5199c4bfde31c9aff46ba3412755d107158621fb089b11a7",
+      "digest": "f6f24a20d3178b7161ba1bbba857fdf0b9b3175fb0f981764a849240b7c97564",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120906": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120906-d2c8c61eb25a9559.webp",
+      "bytes": 20100,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "201cdb2da99d4ed2a49775b68dc6a2e1305f8a321b24f42b8fd0ce7f2d2018b9",
+      "native": "fe846e41e0af8c6c0f67550da947d050f0d507f9150e69242ecff6bf876c97aa",
+      "digest": "d2c8c61eb25a9559f9495fb978719750e77f864b1d140c234df1402e4a56cec9",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120912": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120912-7334b0119b258045.webp",
+      "bytes": 20574,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "99a1e516429e6a30bcb744f035781605c89f3ef85a4ac601ce3f519ef17b7fe2",
+      "native": "9d4a9dc85420fabc04ef30f23520a8187da6f2ae5ba93c5c339603eebfe1111d",
+      "digest": "7334b0119b2580458ff5d1a75c56dc066a59615ee8d4d1fe2b1c11070469e8b6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026120918": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026120918-e7ab8ccf8eb7fc2e.webp",
+      "bytes": 20952,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b3b100094f4fef3f30f5ca19597aa48a488809685f385dc85f2e8057a935817c",
+      "native": "2b7c1ef9a0c6f8a1bddc3d9122371e3380542b3315c1da78c3e85f0f013bb506",
+      "digest": "e7ab8ccf8eb7fc2e664b06bdc0b4370ede3e4d238d4e03997ea1219c58cd11e5",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121000": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121000-4bbe988786c8175b.webp",
+      "bytes": 21558,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "ea3440425e0fa56587a5ed6b72f739218d6c631bc7c7ef1322c6b5e23d0f05e2",
+      "native": "aa13712c7bbca1903c4a02f25764ed85167abc595c99a9687e05e8ee2889e06c",
+      "digest": "4bbe988786c8175b936de9ebd8ae040903d233148fd1d7043f95be79e078dd06",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121006": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121006-0c8f4d94a0ce70e1.webp",
+      "bytes": 21384,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d5a8c2c6118a305fc9a84f2623c41874ea870ba30e537724508d47bb2977fa89",
+      "native": "fa5bc6ff553c74f6feece44d8640758e334099664c1786cfcf3f4b1d51df9c85",
+      "digest": "0c8f4d94a0ce70e172fa40d9ee078bc7c7021d817b153bab94f8a98ca73e1945",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121012": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121012-b5850b97df9c5cbe.webp",
+      "bytes": 21342,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "82faed70066d4c1d2842d5af2c2aba8ed06f4a8fcf93347ad7ac50b66c74bf54",
+      "native": "8314d1e74fff74013727c9a2d658929434d13cc8b63cb3b46df06c51ac074656",
+      "digest": "b5850b97df9c5cbe7c34a8147995c8c8acae05c5f5985763906d57415b84c839",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121018": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121018-448be329de6570aa.webp",
+      "bytes": 21346,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "97d2a422b87ba6c2e1cdb6ec883ba25a513bf7b12c3dddba52467f1bc1ffa3a1",
+      "native": "c81097e6f08ad67781d8516fb9b413273b251094675da0503215e30eca11cf01",
+      "digest": "448be329de6570aa49ddf1bf8cafc5fc3d80c7fcbb384d2e9891c6e63f91b46a",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121100": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121100-858bff66c596f226.webp",
+      "bytes": 21346,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b4b28b2dcdb88f0e5fdc64db0cc55589c1fa2a61c6a639e5a447161daf05d4dc",
+      "native": "b4d93343ebd6380cb5344c8d8f48c664d5434ddfe7f6f0c8be3ff6f915f4308c",
+      "digest": "858bff66c596f22664fd0a5973c2acfbc7d6f4effd1ec12fda47e2177c92a81d",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121106": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121106-ba55c12d9f6e764b.webp",
+      "bytes": 21344,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "90dc2f89a508c9533882f54072ef46cdbadf8d509d69c9011717dbb5635d19b2",
+      "native": "b480ea3c9287bbf1848a1870ad34a0933cbcdf243cf372d47b3d64e31f7e7353",
+      "digest": "ba55c12d9f6e764b2a0bf54a9a446aad19696dc23c4ed4942854b1d066a58524",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121112": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121112-2d79f6635c2ab000.webp",
+      "bytes": 21348,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c936d39d2e63176d9febd88fb15dd6bc0c9d4a54000e2f24b7ca8c7427fa7606",
+      "native": "ef54e7e5614cb90ad413dd7994c16a73b3a58318c6c5c94f431dc13bfbd49d33",
+      "digest": "2d79f6635c2ab000b1fe8ea8ed9ff8c945beaee74e772aa40ae46df5f67c4a09",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121118": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121118-53cf332e3c9874a9.webp",
+      "bytes": 21372,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3c5f4c580207243b2d0e7b8e454d16f7884c45688230e4303335421cd8173073",
+      "native": "7b0f41d25d6ed6ff2ba6199be5330c27192f148f9b9cfe4402c2bb4cdd8f83dd",
+      "digest": "53cf332e3c9874a95fc5eaebe7577cb9ce880cd08fc911d85fd52873f4f24c2c",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121200": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121200-62a9e8a738165d5a.webp",
+      "bytes": 21368,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "939eed6b5d71e219b679546666860826e2e5072a395440a5f610fb314ed1f90f",
+      "native": "717c16a49f0bff7a8b1f86ea7b4ac684d6ba63afe540c89443039b30fe0a5cfd",
+      "digest": "62a9e8a738165d5a201cca70e725d8d3489f65da6c18fa473e6262da818c2e16",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121206": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121206-111fadce41ae2f11.webp",
+      "bytes": 21352,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "bc5289a54cd9177c1970efd5fc2cc713abc551bda814ed079d33cebfcd9c3306",
+      "native": "c2d376d090a098d4811bd497ef67473957717e4b9cf900b94ccbcfc4ca52c170",
+      "digest": "111fadce41ae2f11c7af481ec3f84bf466623f84b8bb8b3eccb3f290e382c719",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121212": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121212-935eb2422fb78670.webp",
+      "bytes": 21348,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8fe13976dd456d0ceac5c3e174676b28e6c387466f153a4db768efc20808b5c3",
+      "native": "4569f9db00c93123dddfdf9813ecc0f307297a7f2483a2c85c055886920c3b15",
+      "digest": "935eb2422fb78670adc291b2d014fb27eb09be5274f69cb1a11e18a30620afad",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121218": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121218-8cfddea8ad8f6e6d.webp",
+      "bytes": 21366,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "494c85c512fd0f5b6619ccee9b36d0d12ac2adf01ebacae51703f94a28bdd459",
+      "native": "a30d95b9dffa1fb22a56af94b2877a2a9a24bc97d9783ed110d2c3dc77e3ac67",
+      "digest": "8cfddea8ad8f6e6dd8be36f257011550458ac72f90cc17786391e58a99da455f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121300": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121300-cfd7ffdf5892879c.webp",
+      "bytes": 21574,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "36daca35d87ec7642b35c6abd99400309559bce2a7b24e718db81bef0ea9e15b",
+      "native": "959548ba529d562f8c10e0d728a06183642bf2dd6bedd576b5cf7f39e7819f47",
+      "digest": "cfd7ffdf5892879c3d5db9c3cacf70e5f1726d750731d9bdf1ba185d16e755de",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121306": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121306-8957616445923d2f.webp",
+      "bytes": 21736,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "446c6affdc1f543597f532725c3b65310efcc3201e72aec6e9896390ee28c532",
+      "native": "d007c80fd229f75107568a07252470e4c06b064a38e558648fbfb43d50c8e16c",
+      "digest": "8957616445923d2faf6f736d716da78a197fc83f296db9fb92c6d809d533421b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121312": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121312-42f389d71b92fa30.webp",
+      "bytes": 21926,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "1d1aa13ecb6238150fe30d25fd5bc9119b9a6d996c04441616a7b56c4086eabc",
+      "native": "cb17b50f19ba607a636cee16dbacb30130071b0111a0a2d60d5a10ffec499fca",
+      "digest": "42f389d71b92fa300dcb995848a87391c01eb383589ec5fc77cf39d8a1e358d3",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121318": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121318-b5d4d7262372a27d.webp",
+      "bytes": 21964,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "e1de21bfeb99cc34619d5208155c6a120adc43a62c8ee3949a34e092c938f2ea",
+      "native": "0be92d34a423db5979affbfffff8f354ab0db7a045411056980ea5c3000c9e20",
+      "digest": "b5d4d7262372a27d46ac0caba308a57e370336b2dbec1d92fff15740d4475656",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121400": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121400-1054956bd5d2a5c9.webp",
+      "bytes": 22048,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "33b02f461d9ec7ebf0344a83d63cd4b1852b0766b7def981cb031d2f722b2ff6",
+      "native": "0b6590df17f82ebdc17901a78399155f842ee29208bdaaf1c2b4baab5ed4a4b2",
+      "digest": "1054956bd5d2a5c9f91e83b057f88d98da4dc090c7110db78869e4a4f59d7d15",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121406": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121406-4c90e436885df01b.webp",
+      "bytes": 22184,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "cdd728e6ee03d4a902dab9a298ba0ae8759e7358d7bf0f103878b0b58514156e",
+      "native": "3d80c682d7814c45c83aadb5399b0a1d89d2543f8e2fd6503e1d436a306ded08",
+      "digest": "4c90e436885df01b8fa712592ba830349dad852814e03614abe0feb0c2810d02",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121412-6023936032afb57a.webp",
+      "bytes": 22590,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "e8b102915083fe4ac0d992f7aa4f5331679c620f106923d0fcf405e942ff50c9",
+      "native": "d31a43c147b45416973bf4d7a650e53920f504f259a9a816f8e6ac888b71fbb5",
+      "digest": "6023936032afb57ac37f89da242edce9624f38fc2611ab11f43de0fcbf84f521",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121418-40a732fe22b2437a.webp",
+      "bytes": 22970,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "5d4847518eb9a08545c69bb0f8f02f93abe3c58c259b19532a05ae678367ad64",
+      "native": "22cd82ebca9f35ae03debee6f321e2a944b365ea5e5ab1427b52365161f57c95",
+      "digest": "40a732fe22b2437aeb4877bf58e2d1badd68ab741bb9c89d07df1638a9b9f193",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121500": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121500-071314f48c952485.webp",
+      "bytes": 23026,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d38659af7ffa2254af8228a96f92602d0d0036b644fec220c98990156ef44467",
+      "native": "cb9eb26d27f5410a80193f0fd2e4a1fbcedab87f6bd47c30a57b9b7cce41bb6d",
+      "digest": "071314f48c9524854c73eb4f290e7e54e6e8748bf3eb51f337fd033b17e046bd",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121506-afa9271ea24b7edd.webp",
+      "bytes": 23052,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "442f44a4044bf28743be57366e8d56cc388bd2677a30af6fac6c2b2915623380",
+      "native": "dffdf951557f7a34243b2484d3e44efb694c2eceb7b5c634b5adcf01955fae3e",
+      "digest": "afa9271ea24b7edd78ea490273aaa9984a6ef05f717d5a3eb71bd4ebcdb4549b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121512": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121512-3d8879812cf74430.webp",
+      "bytes": 22998,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "04c274df73a3388a423334af90f81abf2906ce144851321abdafe5a716b0b7c5",
+      "native": "8beb61527d7dda3e9c50c8b78eebcff19671e76949fdc8998463f8265cc987cd",
+      "digest": "3d8879812cf74430de2afa590f1bcf2000aa9ce568de2fc3bc83812ae21ec9d3",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121518": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121518-95e9313df5d30913.webp",
+      "bytes": 22992,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "56a1590d6ed6e9edd5e5f8167cd00cb064886b54116fd481c80256722ee12639",
+      "native": "9c6ae5bbf9905654174986c82124bfbf867440b9cf94f1039be2f8dee9795e99",
+      "digest": "95e9313df5d309138874c5dc30027a5e646d28cbf18640a38d56f12aca89c24f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121600": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121600-53a7dffb26339683.webp",
+      "bytes": 23016,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "291b446a841ccfe0f2f775dcaccaadab2934bcad07a93b73b94f4a30f042b541",
+      "native": "4432b1cd7fbf6fb49cf9fa055abe69dc0a4747577394c358f70ac9084aa373e8",
+      "digest": "53a7dffb26339683193d627514d3d91e2f7172f4fa2d032b620b31f591f072b7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121606": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121606-f9257683f6348100.webp",
+      "bytes": 23142,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9fa73220476432b40252940c2e5d76436f136057d379ad6b65a029c3fec7114f",
+      "native": "84766166a1991cc4c43100f8a25ef806d428e6021d9fdfb051a19688ffe30e1c",
+      "digest": "f9257683f634810038573409decf188fac59a81da976d3fa5ddaf64d901d8e87",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121612": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121612-fc4122b77e570860.webp",
+      "bytes": 23490,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "0a22149a55a75f261b3201ae5608303d12437c90ba76488835fe2833a08006cc",
+      "native": "2c1a2681c11e8779fce1c32ec68e32938b36011615a4cfed6f05b7af554b8cf0",
+      "digest": "fc4122b77e570860c46c690eea997fdd755ac64a94ad80a1df7da104c86b3db4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121618": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121618-3d975ea2e5306b4b.webp",
+      "bytes": 23746,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "886472058245524ba9b33c68410238173f6481a7295963a8f7167a06445f47b3",
+      "native": "45106720c8110235b85c4ff5282066160e984d92ce9a86868d046d5387733dcd",
+      "digest": "3d975ea2e5306b4b302c38866cebf3a0ace72d2f347f31cea361b1bb0316fed4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121700": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121700-711fed634c65cf48.webp",
+      "bytes": 24002,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "394ecc8cebef71ee0aab3abb89cd507ce72baf852f1511a37483ff2bbf4bfdc0",
+      "native": "02b1d599fb4c75915a036eb870e3829b8fc7178cb65f367473eaa53c240c2c85",
+      "digest": "711fed634c65cf488fdbc79de4cd8a6f61aa7ff9fa9c2e74f6cb13026f01db9b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121706": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121706-d57b3b51dc46100e.webp",
+      "bytes": 24028,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9ea263270ecf69d012b7a4ff764190053561d18eaf4c7d3cf77172f3a0a03126",
+      "native": "68e7c1b1535235bf23c3ce232cb69ac25c379d5fb1b04e4a59aeab7cdd957043",
+      "digest": "d57b3b51dc46100ef7885f3f9f25d78c28e00929ddd4c6e9db8aac6b8974797a",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121712": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121712-5883c187d558bf1a.webp",
+      "bytes": 24376,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "e2608970e3c47605a2d439f7fc5861dd5d993e34ee9b583f0ac65f64f67bdc33",
+      "native": "4219ef08b4e3780b813d72ce8ad0cd7b1e775768f596b9594c835a5a20a7811a",
+      "digest": "5883c187d558bf1a0df97eab79076d575fd50b89d6745f540c23560a50336f17",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121718": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121718-9a2b49c273e83fb0.webp",
+      "bytes": 24428,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "79b3bcdb5df712f31b15a4582818008ca84646e62fbc6fc62cac0bcdcc23c36f",
+      "native": "0116b69f79780cab0707cf242e05a98d4c8b1979287679f3840d4711be1e93db",
+      "digest": "9a2b49c273e83fb0a4c756dec40a7b609fa86d350b17d0a645bf4167faef4688",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121800": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121800-70376ac31895a4cf.webp",
+      "bytes": 24534,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d507b1870bf620d22bc18998323fcb971398bc4c067a21c713144b2409a21d9f",
+      "native": "ba9f5dacf58380eadaf0a64aa3ead2de38dee240c03f004722c7dbb4004981c9",
+      "digest": "70376ac31895a4cf1b5d75cdc4b84fe14e78921d20f1e5587e8c1c76b627235e",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121806": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121806-6d80988212deb3db.webp",
+      "bytes": 24526,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "81359bcf3cf1a338ebb97b46917c9164a5fe566a0ae7eb0cac3db421c05390b1",
+      "native": "e7f85029b617cb34b19d9ce2f404d7bb4d6c3998b8c935e2e88c784f2b9de064",
+      "digest": "6d80988212deb3dbb5b7f16b7c1bf0af3b8dccfeca8e989911c934b2b5482ef3",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121812": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121812-013a536af7aeaf49.webp",
+      "bytes": 24524,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "94eaf29d2a6aefc100ee6a9c6d15d548c9bd48eebb8f850ec0247236c0fa51de",
+      "native": "3fc924ea2f7d50bed5fa9584ed178be802d07d8e63726dcf145594d640094ec6",
+      "digest": "013a536af7aeaf498e2559607583d3524eac61aa70be720e506e4d4f52efdac8",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121818": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121818-85180f5699c1debb.webp",
+      "bytes": 24526,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "89ebc9012fc5c96acb41cbddf56628d3fc356588548ce9b7f31945139c2358dc",
+      "native": "b7af42806dbb70681460e4923103b99c1e4ae6e229993d090fc08f8658dd1316",
+      "digest": "85180f5699c1debbe3a47227d49316ee60bee734542356457d53a450a709fd79",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121900": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121900-5a3e1fd3a9e7c7ea.webp",
+      "bytes": 24638,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "78cbb4c904559c09476bf9d7b299f5cc7becab99092aadfa3135ef2e43d32609",
+      "native": "b81b20891c40bf934a85d87107393f6e33f2f93aae9a2d9fa8eded26e69f7d9c",
+      "digest": "5a3e1fd3a9e7c7ea9f67d5c22afff5994b14dc941e251ed379d0ed4be9a94808",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aifsw|world|pacc|2026121906": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aifsw-pacc-2026121906-6a93338165c185a7.webp",
+      "bytes": 25030,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "2477f9a2e679d661032736de42c77be1f5fa7c16564ec7be5cc9e52ac151807a",
+      "native": "0bc49f9c97538bd2c28dd186b16d2c9af655366310d04785e495cb89a007f05a",
+      "digest": "6a93338165c185a76ba026bf2fe7abc46d383b1b4e72766bb1ea240ae3263294",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120412-6d3c3e4eb2fc741f.webp",
+      "bytes": 10812,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "6de75829cc210932b6b5eac02ece957dc290b285073ee1d72253dbd37efb4866",
+      "native": "7d4a7211292c69baf4d0c0e62ff2d92c3725b5ca8088efbc976866c3047892b4",
+      "digest": "6d3c3e4eb2fc741fa011ad93cbe2811a9a49e11b262e8bd5646ce8c1bd0c5ad6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120418-3671a057838afa7d.webp",
+      "bytes": 13464,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3b1fde88da308ad913b7a58944907f84b2a64c528274440dbb983504f9682afd",
+      "native": "da158bbb5e22e2298ef1028254b416f37ae21fe01c0e1799921ef43fb51b815c",
+      "digest": "3671a057838afa7dd9793b6cf1ddd1a42caba6a39f5841e92b5ab321251f2f20",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120500": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120500-1bd0dd1e2013e994.webp",
+      "bytes": 14728,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9e3c56c05d56e9598a6f0270732443381b83b75eef3954630d5ab4c439c16164",
+      "native": "83d3cba3245c3589217d9ec432c00d09858e38c43f9ed2eb1627b8414c2cbb0d",
+      "digest": "1bd0dd1e2013e994a91b68bf78eb39ae394817c05aa29857c3912d9ed14b9fe6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120512": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120512-768916499c2fa7ee.webp",
+      "bytes": 16718,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "54978222d40f9c4f2ceafef999f14408ae47f7ee6b7005e1057cd81211c8f80a",
+      "native": "722490e2a5d621ad18a66e6747b3f1abfa3d64ff601e2e357689636e3a67511d",
+      "digest": "768916499c2fa7eec58df4a529e204de12f7f924aa2114905670b2303a37cbba",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120518": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120518-bc7e4b5f71bf4f49.webp",
+      "bytes": 16862,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c057f7501c7f5072d92f9c3bb152036b743954ba84280a882d1d749f406dd414",
+      "native": "1418016f88d5235b671f02798119eb9b3de38f0a27cb8cded27afd7957c10870",
+      "digest": "bc7e4b5f71bf4f49d6be566828831b7fd5c0496c27647394c438c23141e4b1f2",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120600": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120600-262443538f6b8bde.webp",
+      "bytes": 17490,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3e8882154106542c977b230a34e04e3a22bdc183e79f42b8c5cade5361051033",
+      "native": "88ee3dc8080ef5563f73fa143efd6f30bebeade0d3a259200245236011c9ca51",
+      "digest": "262443538f6b8bded080999e033bb4ddeaf77cd8618a72f0058772f4e281ebf5",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120606": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120606-c9908d18d2011f37.webp",
+      "bytes": 17860,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "316f9b4d4a0c3fbb2b3025d86b8cb22463e952c125a81aeb2d97292c743708ba",
+      "native": "4639dd434451302024d72b2b1d495e28e8c4903e320bf63023d33f37b06ed5de",
+      "digest": "c9908d18d2011f3739da0f65481931ef819b792f75571089f4ca65b76f1a2b58",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120612": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120612-20415285cb0e946b.webp",
+      "bytes": 19318,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "6d0483c504ae7ba0b9a78ce1b5f58e039a8c3535b381c8b73cb5737e7659e2b3",
+      "native": "4178807916c770dd0e978e13acbffea7c57a03cee81adc87f67a0d857c2deea7",
+      "digest": "20415285cb0e946b46399479ca7344da6e33640e0baf6309fc8f34a08417695f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120618": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120618-a86bd96e2a4422a2.webp",
+      "bytes": 20874,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8257f2a55a4c8eae1a1fa3c8f76dc7fa5b7382d36cb466eb22dabf3fcac5b10a",
+      "native": "d3aba413107679437485a903c1436c6b39b1646d598c5789b46710ca3443a859",
+      "digest": "a86bd96e2a4422a2d4de2df97a038c253c6caf0024b41e4dec3dad8355ab910e",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120700": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120700-cb8edf999447617e.webp",
+      "bytes": 22926,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "166674e7ac0f2d97d359c6efe84f81174ab8782dc543a7cb4f62c2246d2ffce7",
+      "native": "3608488ddec6a41bddd54e3c0ecd2beafd32f80abc7a532c14c442f13f5fc750",
+      "digest": "cb8edf999447617e11be35d8c7041c764f2f557d4a54623d0d9bf812ac27d2cc",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120706": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120706-cf10f93d54e709cc.webp",
+      "bytes": 24634,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "7ccfce07e008ef25037b36781ceb16ba3a983cff2f277094d4fa3f95c3c825a4",
+      "native": "d74c938dd7798aaa7512e6a78ff4187086b2335542a9b82933d9e69477e7fbb9",
+      "digest": "cf10f93d54e709cc3f1e6bbbe69f88124e8ebb2facb0b70566111708c3f33497",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120712": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120712-3ca7fe13f50a399e.webp",
+      "bytes": 25772,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b81372cd0fa140f2c9c6e26f40d688b688ca061ba054cf0e80ac261e33ee2427",
+      "native": "3b93d8b365b40386e5343ec2bac8775ab8714a7e505b3f3e3a2a9b531a80971e",
+      "digest": "3ca7fe13f50a399e331a8f0bb0343ce4902a51545b7436447b9c6a4dce562083",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120718": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120718-6ca537852fac3693.webp",
+      "bytes": 26446,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "fe6020c4d364b37fb56c221ef099e6444b6b7a7c2d80f8824d092a7918ffa946",
+      "native": "54e967368a6bb8eeb1003c0b64bdb6a3bb824b438a660956ce85cd61f70ab0f6",
+      "digest": "6ca537852fac369316219270b5f799882b19def1b75e033946f1cdf0f0e1f613",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120800": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120800-2006b12f163a9482.webp",
+      "bytes": 26752,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "02a2532078430974e51e1a3597d47c6d51b266f2b7432fd8f34a6379a92be4bc",
+      "native": "144602145557ec3629c32a54046f3b38dc901713edde63405db98a5b8aeed056",
+      "digest": "2006b12f163a948210330eb54353a3e73db77b9a38edb2068f2e0795f7d26683",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120806": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120806-0cd3a2a91184c49d.webp",
+      "bytes": 27262,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "324eca774777515a33997c753df541b81c024df5804f5daf2d37905d6a7a65eb",
+      "native": "eca2e679e491588640129f029238bf1ebecb28c30cedff4489281d4f089097b3",
+      "digest": "0cd3a2a91184c49d8a04044523546b8f9c2c5262b2b419fd6e17ae25f5a7dea8",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120812": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120812-7b44bfca7989146b.webp",
+      "bytes": 27888,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "40ba3b97a531edd3cc4e3971b84e38d4388411017f164475ee5c7de12ea6ad6b",
+      "native": "55a17ea2dd888b99536d15643ff354c52b605dbf2d96efc53c9c5bd3442f23a7",
+      "digest": "7b44bfca7989146b9dfadfd7c534e546a8623cf9cc6da8ad63a6cc5ef1dcd596",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120818": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120818-c5102b9dc465da7a.webp",
+      "bytes": 28902,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "16442c64c2d13eddf5867a3b790267a2a2b6b063f8e7446e3502ddf3065119da",
+      "native": "c3c10703c1f4fb1ff87a5a67f6a75143e1c3a00ed2ed3ca524f85ba0ebd29a61",
+      "digest": "c5102b9dc465da7af4d8b090a7bda62680d76eba136e6f26417a56dbf7af2a57",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120900": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120900-fa49d113d96f9304.webp",
+      "bytes": 29820,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8a72e4457a0279b9befedbd611185b829cf4f1361d0bb2eb8ad31fca081e996c",
+      "native": "3428e9bad614f44ef5243a83f2fad11940122936b5ca4eff201bf3bb2cf0a498",
+      "digest": "fa49d113d96f93047588143b4665e9ed82efe6e2ae65dc3ebcccbfa2f91fb74f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120906": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120906-451f12f38fab3986.webp",
+      "bytes": 30726,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b90fee340783a1f264d3620551c6cde996d71cbd06c932842a9b87322f715424",
+      "native": "5573a17b15a676af3e06e6cf345dab57d4b2fa2255b5afa37ae9528785f01871",
+      "digest": "451f12f38fab39861f839738335607a1854244d5b5b3824c6a80bc45763d38de",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120912": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120912-e5be474aaa6fc401.webp",
+      "bytes": 31780,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "1f525b4b7df000328af3597f448d7eb11a744568bfa05bfea4fbb6a8b1853c59",
+      "native": "2d0ca61af3e195dd6738005bb2f6ef67c3e807cd72b9194b994d1c085468b8dc",
+      "digest": "e5be474aaa6fc401d6c5531906ef9440617c0c3859b1c81529cb1c12ea37dd2a",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026120918": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026120918-73b0a3ff2f701139.webp",
+      "bytes": 32566,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "990d89f590c5cde75b05eb8f5df71a788260d7570be3fbeeea6ecd4afd875c23",
+      "native": "f94aa654d24e7e653de364c9a5c133aa0ff302edbe4faec665f463cac74d19a3",
+      "digest": "73b0a3ff2f701139986b440f760d9a2988fa4077339f1d7616d6ef30a913fccb",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121000": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121000-3e909d31019c719c.webp",
+      "bytes": 32912,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "66e98c62adcd8233f30a6fdd8a66a48099d38c407cdf8af89a401b728072b735",
+      "native": "f5b0919d4c3602c88fca4a0a2ac5d7af9d763d806ef4db270e2f4019a50460d8",
+      "digest": "3e909d31019c719cf514404847eae3fe5ef4ac456e55c3c90e32ece1fccd81c4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121006": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121006-4617fa0233493c49.webp",
+      "bytes": 33050,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "6b588c16bec47c7dc142fcaf545ae78b4f7ae75a350285cc7c4d90d981040b30",
+      "native": "1fae63f14b09204afc8f5edf277b156d22c2e706965381b1a7bb736a0b72ee6c",
+      "digest": "4617fa0233493c491686abd4d07cc058fee1283eb022bde9f82fe1dde5a491f3",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121012": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121012-15ecff5a32eaf31b.webp",
+      "bytes": 33086,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8680abb297d6d1750b493b403ddebdac2c1a5e5d48c7b9929b42eec8bac66217",
+      "native": "2643863441d1f8ca622ee4a69cec15055e4071ac77b278b5b711a620875d7eca",
+      "digest": "15ecff5a32eaf31b0e2e13852a91b9c810fa0d7359ff56aedcbbc4e15a6b5e25",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121018": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121018-c2ca91756415fe77.webp",
+      "bytes": 33134,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "20d9913218d5ace44d70dc330d78498f5fc1fa5c736e6d63fd2fe8e14ddc3a53",
+      "native": "db6fbda20759033bdaee1e9c8499d96f55b5af71dea9a2f0cbf9bf313ce500aa",
+      "digest": "c2ca91756415fe77451643dc7e5b39c8d32564a9f9e4f4094e1ca03a40c01944",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121100": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121100-12f600b48f7ccbb7.webp",
+      "bytes": 33116,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "f174767e75654d1094acba42a4d1fa330e0fb713e21c3b26e8ccd585b2e8e45c",
+      "native": "64aa95fef9cd1d01aee7ff30ba70913060be557cabbe1b94e1c8f08b16295751",
+      "digest": "12f600b48f7ccbb710d95d6b8ceca487555c996be5741a62853d29d192f5ac66",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121106": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121106-c7d8696977359457.webp",
+      "bytes": 33056,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "ea793722200ed5ccf044208f6680cf92c0b0d4a182ec2fd4c1d7f7891eaccb02",
+      "native": "72630e6b5712e39498dae7f5b658a7080f040e991a559ff89b59444bb69db99c",
+      "digest": "c7d869697735945773f4ea13095f411c75d807348296a37c7641853eb8207f06",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121112": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121112-d4a6bab8d9ba2e23.webp",
+      "bytes": 33100,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "72cfa6925bf224c1aa0cfad256aaa65e3ccf0a4dad95a805c110aff2f2ee2dc3",
+      "native": "cd68876ed72fec79e6d0ffe9d19eae6aaf5be56148ca36403fb9f927013f4fab",
+      "digest": "d4a6bab8d9ba2e236bc4d7e9d53c0cc4053213a827184a3443b49854c2d31b81",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121118": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121118-a7ef1e93e6f90cb9.webp",
+      "bytes": 33132,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "93c046ab863bcf1251eeacf8b231a0298a0d1ff9804c8f0c6a475838fa1e2c3a",
+      "native": "5f9865c389e8e1a6e7ee6432504350df1fba49adb62354fafd557ecb9cbca76e",
+      "digest": "a7ef1e93e6f90cb9d43f7f1eb671441d40727897f2b7f02d162fc2664018d845",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121200": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121200-8db4c49c3fae041b.webp",
+      "bytes": 33198,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "6f53c3abea45adb02b310b6f84477485beaceee6cda8eb07ef7dd894d272f289",
+      "native": "864d30317f5e3b26b91c197066ff186cf628c0a69164da4f8c0ec74e93b5b588",
+      "digest": "8db4c49c3fae041b4fa6888529b6209a1e625c876f5a35c34da0a3454321c231",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121206": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121206-005f9042bf0ceaee.webp",
+      "bytes": 33174,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "6e601e4dbfb2cbd21a9d929f76ec6465708a2f8726a25eb573f3ad34f474b120",
+      "native": "09100d010a8f499c9fa19c41dd3eeeb98842402f925d12034c078c8855c95075",
+      "digest": "005f9042bf0ceaee01db6a49ae7e358ac264befb64bf1a3bed1e53460248058b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121212": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121212-3735dcb9582fda45.webp",
+      "bytes": 33268,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "4f9105112a91bad964fa10ebba309f471d0cb188c260ab3c332b322287a4932c",
+      "native": "93d1539689fcaa0d05c2b477215df8dff65c80ce6ee211dcd71e91d441b8a085",
+      "digest": "3735dcb9582fda45842d0c438c1b592afd13e136af7402736eb1fd03cde46e82",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121218": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121218-3581f3b0f40202f8.webp",
+      "bytes": 33372,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "724a73c36c1e6581b795c037350875dafb4968aa0b52de1ce4f21f6e89a235df",
+      "native": "ccf6fb8b8e869082f2eefbf76e9bc61046f24a3f5f8bc9214a9cec4b8768db44",
+      "digest": "3581f3b0f40202f8489c60a98701c097b93da696e3c8588bbcbc66db3e584c45",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121300": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121300-f25bf374777b1aa6.webp",
+      "bytes": 33772,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "5d6a707c94255589cd93af665ace30d62749714f34541fe29aeb7bcbb2c1b80a",
+      "native": "cb35bdf27730ca8bfefcaadbaae7af1bde408cc647a4fe33444ebc32e4061722",
+      "digest": "f25bf374777b1aa6f803c4d0dbc0385ef26cdc0ff771cc8a34ceeab12392d158",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121306": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121306-c763d9adf3f51e2c.webp",
+      "bytes": 34012,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c0c5ce984586da6409df404ebf7987e987d68c7a127f0031ddc2b31dbbdd6ae6",
+      "native": "e14d316e57b6709ce1f42b64e1b327107e17d45953112585f765737c82e37498",
+      "digest": "c763d9adf3f51e2cd0314757f9e4593255c921539645ad3f9c743097a97dfbb0",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121312": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121312-9eafbebd5907a41f.webp",
+      "bytes": 34200,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "319c78d5919b8b832b05b94449bc83d9276b981d748919959a028f2fa6ac6414",
+      "native": "67976deb405a11b9dbcef6f3d02a45a8a6eb7baa5e79eff808193ac1dd3a42ce",
+      "digest": "9eafbebd5907a41ff68d03825b54e0e2bc965950e8b680b7c624f2b7fb3cbffc",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121318": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121318-4b698e1e55108e45.webp",
+      "bytes": 34236,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "f0e4aa298cb052df3ab6177e712352cb3171cd46711f5111a0bf7afe554ab1aa",
+      "native": "62ee91898f64248fa11303b4f7aaa25ee3496713af7ad7778a77a625c8e3865f",
+      "digest": "4b698e1e55108e45d8702112b875e974babc0c340284cdea74b283a98387ee10",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121400": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121400-e7fc737c73a8b99a.webp",
+      "bytes": 34186,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "54edc135ee42a83246f43d13e83ef833702a635a7a1fbea1e907a311cb5e4f51",
+      "native": "5b943e9b7eed788757999d74c5bf29996aa26cc8868f2deca8c91b829b4be99b",
+      "digest": "e7fc737c73a8b99a17215c27cad927825a128e454e4ccfe8ea291a31d1cb0713",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121406": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121406-6f1a3597172b48e0.webp",
+      "bytes": 34242,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c2b9e0ced00f93938cd29f671a1cef6b04a5ccb2dd5f6ce11f38e23f633bbf48",
+      "native": "f82c23ee04ac4806ec263605b0021e2418c7383c5f3b823212c3318f66ad563b",
+      "digest": "6f1a3597172b48e06d7aa3ddc1c60be7ceb5df86e0324000de52383d14a35ef0",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121412-91a45d09da81e3cd.webp",
+      "bytes": 34680,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "782ad8a54b0636bf37ef497ae04a1f558842a09f68a4bbe655e351b208fd2f14",
+      "native": "89a8f454bb7d1907b0c46ae1466d81d5c648c6c718ff61a28b4228e6d5ccfeea",
+      "digest": "91a45d09da81e3cd9ef2e1dcd09297d5d13f9736e33ad495c9c6cf4676df51be",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121418-6a9d76bd76c85d18.webp",
+      "bytes": 34844,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c6326e78d505354a6401f901da12dd4928fe0bf19aeb10ec7861681cc273be6e",
+      "native": "a3a7fd6d100ffd621e052562f9014c0033238bf232e1184b1cb1e77ca5116c57",
+      "digest": "6a9d76bd76c85d18b1769d28032209c8fb5469fd87e40d7b11a625357ed54cf7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121500": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121500-5cd4172b9a896cbb.webp",
+      "bytes": 35022,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8d68528ee4c93efac0418db4c9e67df2a9bf491ff5fc6fdfeeef755b9289f289",
+      "native": "f346105a4ac1dcf2076e99bc806acacd7b4272d114e3aa6df593e4c231d65b24",
+      "digest": "5cd4172b9a896cbbfeee788491205c48d1b1ff07e488746af441388e9b2fb055",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121506": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121506-a25f81653bc143ba.webp",
+      "bytes": 35412,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "4b17e1ead5ee441ceb401ef34fbd5f1679cee332f9b006837afc52d60db28950",
+      "native": "9405c8334f636f65cc948b2255260db20beaea34d94b38fe02e45a4bf75fc310",
+      "digest": "a25f81653bc143ba21c6611c8f9ca73285c95ea18e60d388b3709fc1e383903f",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121512": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121512-6c055d7586f07321.webp",
+      "bytes": 35674,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "91e3471bc260d6b99ccbbd4e7d9b299ad8b404d4f5025e5f380fef79158b6dbf",
+      "native": "075fc8c7e3e565e1b6b82055f1ec9c62982f9a88cbf9cc1ef6c27073558b8963",
+      "digest": "6c055d7586f07321b258c4dd02ccceebd14c408d829b4d8bb5d8f859b154fdb9",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121518": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121518-7c800ab733292c45.webp",
+      "bytes": 35914,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "14e3aab5daed93df175ff105117908d7be32e9ce02f5d9c6f356fb6fb3186d5b",
+      "native": "9a885bb83ccdb133fd48c7a7e452cb62f924c1053012e69796de045262f67843",
+      "digest": "7c800ab733292c45d64635847b26c1ba21a2503dd00cf69c3a93ead475ff4e42",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121600": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121600-a82c4197aa6de2ca.webp",
+      "bytes": 36142,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "97ea00a7c869f7da42325c2e88dc93b7319df6019ddf3a7c6b1c2305cf014a26",
+      "native": "88d718ec39d6189e3d8d3a04225492d06de919da690f2b36ed5accbfaea7e7e4",
+      "digest": "a82c4197aa6de2cae197630cba5b067b0196030bf6f7bc50b9303ac1199e0dd7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121606": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121606-cd7dfc11a12ac541.webp",
+      "bytes": 36212,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "954bb8e63216dbba2bbea7bc400c29b04180c7a9fcc1dae90c0a9247c6d5bf8e",
+      "native": "62b49c69886590fb0c34b60231bd3a213d53c580f7e0d2b30ac421568ec7b9d8",
+      "digest": "cd7dfc11a12ac5413e960db189abe9b03d37f165274d8e7b9cd7b9c7958b702d",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121612": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121612-f2db7c9ccc186cb9.webp",
+      "bytes": 36202,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c36cea667c5355226cd6e160cd9d5103b071a07dfae9cdfd6359d5b35288e577",
+      "native": "4d0370a79280cab2aa8820e00387365fef4c5dc56be3bf1b1d9f681c8dc3750f",
+      "digest": "f2db7c9ccc186cb92300a689530618383c40307748ab46400f490020db955983",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121618": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121618-58a047ff1ba09a65.webp",
+      "bytes": 36176,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c77acc300a69c366d5a8f6a58bdfc215e704904bc4f9ba990fad47e37e7af2f5",
+      "native": "1de0cfbcbcbeeb2bad6846f6fd345b47adf350aa3a86955d5034f0d29b9938aa",
+      "digest": "58a047ff1ba09a654fc37a62193d133a62e0c33faf5accb6e91770fd5c1453c5",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121700": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121700-adc03a4d19b89a8c.webp",
+      "bytes": 36174,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "df35bc2ad708bbb65bd2b8d495eddf512b24ed4add9fd1324a5b95393a1261f0",
+      "native": "60b8f0d456065720fdd2176d68d3b803e513ea8f81afe0e1db7227b07232d530",
+      "digest": "adc03a4d19b89a8c65e9cf4edac2e21fb193f6a00364f53f1b77e47ca0f63557",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121706": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121706-462e9ededbdda65e.webp",
+      "bytes": 36202,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "bdab537cf3a7d6041c6b667f64913723fe369631184f3b409ab602264f9eea39",
+      "native": "0cffa3bfaad30b7cda9495f8d949e5fa47a64848bd5cbcfd694eefa528fd640f",
+      "digest": "462e9ededbdda65e64f272bd9890f8c0714a5531947160b3f83808c37ac93010",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121712": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121712-615ffbeb375222f5.webp",
+      "bytes": 36258,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c52a96d703eb1186ec8ded7399e349cf2eb3716bbc5ce727e881017ac608295a",
+      "native": "e7b21487aa2f47dfab85706480ab05b7a44575eca498cfb8b217631159a3bb7a",
+      "digest": "615ffbeb375222f5966748d8faaf09a2f6d11d2d0de336cbf1e66269f6e7e607",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121718": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121718-006f7971555e74c0.webp",
+      "bytes": 36248,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "91b8fe0adb31fe601df38e2545bcf788b549a0dde51334a8c85fcfb9cfd549e8",
+      "native": "e2320b78b226542edc064e5ba1ac64c7398cec1d9b99fd0c022d308bcbe553d5",
+      "digest": "006f7971555e74c01a89cc5411f42a46da4515d668939870feccbfea33de2730",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121800": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121800-ed6b817585574ebb.webp",
+      "bytes": 36242,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "87f9248f3812152f307783fd224a4b2e014021976343230b88d39f0793bf4300",
+      "native": "bc6374aa8c974cb537174ba206ac1f247b7a0eba9dbd49b64ebc302bdccad1f5",
+      "digest": "ed6b817585574ebbe6968d8804493757e02ffbefe8551b7f2bcfe63a2912d6b1",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121806": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121806-9fe0fb4a436e4ed6.webp",
+      "bytes": 36264,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d3b7f424e25d8cd0aad3ca845a268806a5452435d266106c02968c8723026cff",
+      "native": "feb74dfaa2e4774498acf74e3994347a747f5d2698074bd8b7c759a9a0aeb111",
+      "digest": "9fe0fb4a436e4ed691040ccc856c3268a6d186e30208d35a080a742c60bef96b",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121812": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121812-2ad7096b936de590.webp",
+      "bytes": 36224,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "e674d066d3a9aca96ca51789288ca17b64ceaff8308b9f33e1a90c0d535b86bc",
+      "native": "28d8abdc99fe2fa4b706e15196a20b2a1efbf9d4988d324822cf3465a2e27401",
+      "digest": "2ad7096b936de5905e396b09317d3b4fa00e5e0a5730bb029fa1e538192a72a4",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121818": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121818-0b04d6f75598d705.webp",
+      "bytes": 36316,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "d899c32c068cbd64a16d08aea8f0aaa2f091cfe906401e8bb212a5c20f40b65a",
+      "native": "60c985b544b9690bf0ea705641e8e835d29d47231f04b3c8f7b21a014b394963",
+      "digest": "0b04d6f75598d705a61b2a3ec1706793cd390af575272ec2a724b2a300562233",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121900": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121900-afed199a08655928.webp",
+      "bytes": 36330,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "2ac38ea361fa5bed9958c608081f0180b59d1056e32db89ef59310c81baea7eb",
+      "native": "f0d0828cc52c3c48333283abdeed5c4a619429bf034bf082d745dbc014cfbe97",
+      "digest": "afed199a0865592818d8cc5d55b863a6a0d19cbd68dc06301a2848ab401fdee7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121906": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121906-fecd633fdd1c3f72.webp",
+      "bytes": 36326,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b908ff04223c8eff3b9e0038547fa9531d2eb0b05db9714e08f17a1c999f169f",
+      "native": "ed3c73d4dd7e8d4a0d2e3fff8c432b266bdc7ba08dc454c3137a4b50b3eabb5c",
+      "digest": "fecd633fdd1c3f72ab51f86113e390b645ab5823112ae509c96736392557be72",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121912": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121912-0a043761c73aad94.webp",
+      "bytes": 36338,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "0a8fc67edd24c858a9860e16fdf87be3114752b3feb7b79eb00fdded223248f8",
+      "native": "df15ff255b484af315d909c5c8a4726d65723ad0bea4a831cff9a4b83e41d9a2",
+      "digest": "0a043761c73aad9431e8dd02039c55117d215d2323380b127003beccb380d52e",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026121918": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026121918-8996a9cb43f12b61.webp",
+      "bytes": 36312,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "0efa56fcce3ae9c17472b2a65cc4b09daae17b9d25613edef2deef95024cbead",
+      "native": "f182f2ca020844883464f40e194eb2fc593d2a0f865cb9755347494a5d31e128",
+      "digest": "8996a9cb43f12b6135f3532b94b6c9e91f66208637f645a64f7be6cd4f56824c",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026122000": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026122000-ffdffcc776f8c36f.webp",
+      "bytes": 36366,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "7e1ee24dfc3840ad071140150820239399af958c4955dc06bcfdda088ea74ded",
+      "native": "11f548c91eeda19d48803136886166ce6405417f50a29af09db28fa579d03b2b",
+      "digest": "ffdffcc776f8c36f981f4395ec34b0825e1ffee44204c85fd0f19233ad3eeb95",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|pacc|2026122006": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-pacc-2026122006-7e3b12ba39f7a31c.webp",
+      "bytes": 36334,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "8677dddf43cdb62ee9665b78a3bf11184ef8626e513c1af20f10b52d1d2729ca",
+      "native": "6bc7ffdd5f61bdde5ff18b5181ae1f978db699ab4b31c11fa94303dad56994e5",
+      "digest": "7e3b12ba39f7a31ce69d7ab03d57c8e28af3ebc3780511e6d171ef2c197d48d1",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|t2m|2026120412": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-t2m-2026120412-3dd7873cb66e5c59.webp",
+      "bytes": 49480,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "3c95a1b03735297ee4ba5136211490746e0be9fc124c1131de16e8860cf74b98",
+      "native": "79f47843bdb7827ba93c553d0c6fc7e5d6966753a0f0ca509261ffb2bc6a203f",
+      "digest": "3dd7873cb66e5c59a07258b19968b39b1cb2018b060241d51be61c00621854a1",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "aigfsw|world|t2m|2026120418": {
+      "run": "2026120406",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/aigfsw-t2m-2026120418-34dd7380040984a8.webp",
+      "bytes": 48746,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "c969fb4e831110f5de9f605cf87e76ff01c60dadd5d6f7294525e2bcacf206fe",
+      "native": "b57e3d0dc2c3575e203977e33465a2ecf44dce2270b47ff290295895d7501cba",
+      "digest": "34dd7380040984a882d873bb401a88819cbc2fd276f85391fc347a20d09a3c66",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|t2m|2026120400": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-t2m-2026120400-fdb4a22571b39fcd.webp",
+      "bytes": 46898,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "35bdeacd798d7318408580184014a0dde7e5c2771b7d87a693a4d07b3616dfba",
+      "native": "e64e57bfc47d21863dec67bdb98d6daaf73e4b2bdca987cb26191841b6ec0d35",
+      "digest": "fdb4a22571b39fcd5bbf73841afd460cb720c2bedd89a68a714da308119ba7b6",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|t2m|2026120406": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-t2m-2026120406-c1d9f7f9d35cb576.webp",
+      "bytes": 46816,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "b9859628ed57d76139af2787159d18bf9977f892aa6673bec9a101f5fb6c856f",
+      "native": "23ac35b82585e801988341b193f6e28c654c2f390c99364f89f204d7e4c860f7",
+      "digest": "c1d9f7f9d35cb576c18dd2f47a484199fc45daccc3387b0d57ab494cb7c9fadd",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|t2m|2026120500": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-t2m-2026120500-e26520b4247bfd7d.webp",
+      "bytes": 47018,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "1e79492c4919e4ba681be8c9ee8a1d3ea120d062466fdc90bd5ba2256ea93422",
+      "native": "73be4bfd51ea44ecd1a25d847962dbe79508bad865b4609d9ef91f374482ea0b",
+      "digest": "e26520b4247bfd7df49367468d73c24f056a12829ca686d40587d5a4b46e3ade",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|pacc|2026120406": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-pacc-2026120406-02db2c2c09a88be1.webp",
+      "bytes": 8224,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "adf315e4d8eef96e30b13be51d23d6ec44d9bf2f2deba62e5f267d056f4467f6",
+      "native": "abec9b63ee24844604781ee68d0c4c97288867d1eb11098e5c8568215abf98a7",
+      "digest": "02db2c2c09a88be1b173cbea39f0c219044e3e685cb43b346d7b0f6693c4dc77",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    },
+    "jmag|world|pacc|2026120512": {
+      "run": "2026120400",
+      "bounds": [
+        42.9937670482393,
+        24.628806397304317,
+        64.54864345411761,
+        39.77225537339224
+      ],
+      "path": "/assets/metstat-terrain/jmag-pacc-2026120512-549fc99587ce243a.webp",
+      "bytes": 13070,
+      "size": [
+        756,
+        613
+      ],
+      "parent": "9c3ac001e8cb9183bb6e25700ea8fc2e20d8f2bb15177f19deee45105edd091d",
+      "native": "5a7945a1fcbd6e2af5d51ca86ec3c29f2e999cdee4bbc144f88a1b513794c66d",
+      "digest": "549fc99587ce243a4352a1dec4df845ba6f51fd1da2ce5311332382a9fd717d7",
+      "boundary": "f5baf7608cfd306ab1ccbcf982ab0664f7a3b854b441d4d78c5d9ebe630b2264"
+    }
+  }
+}

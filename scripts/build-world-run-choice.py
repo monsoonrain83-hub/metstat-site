@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Create an OFF-HOST UX candidate from the exact deployed renderer baseline."""
+# Do not disable the exact-release input and output checks.
+if not __debug__:
+    raise SystemExit("Run without -O; release verification is required.")
+
 import argparse
 import base64
 import hashlib

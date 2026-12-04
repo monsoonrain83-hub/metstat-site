@@ -6,6 +6,10 @@ The existing viewer script stays unchanged. The extension is classic JS loaded
 immediately after it, with a distinct content-addressed name and SRI.
 The embedded bytes are the public geographic mask and tested interpolation.
 """
+# The release builders rely on assertion checks for exact input and output hashes.
+if not __debug__:
+    raise SystemExit("Run without -O; release verification is required.")
+
 import base64,hashlib,sys,zlib
 from pathlib import Path
 

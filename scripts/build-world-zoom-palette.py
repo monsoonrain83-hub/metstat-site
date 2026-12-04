@@ -4,6 +4,10 @@ Usage: python scripts/build-world-zoom-palette.py BASELINE_SITE_DIR OUT_DIR
 Read only in BASELINE_SITE_DIR. Writes only OUT_DIR/index.html and one hashed
 asset, with exact expected SHA-256 checks. Never publishes or modifies data.
 """
+# The release builders rely on assertion checks for exact input and output hashes.
+if not __debug__:
+    raise SystemExit("Run without -O; release verification is required.")
+
 from base64 import b64encode
 from hashlib import sha256
 from pathlib import Path

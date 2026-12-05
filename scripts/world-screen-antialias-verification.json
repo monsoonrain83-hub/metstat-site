@@ -1,0 +1,21 @@
+{
+  "release_date_utc": "2026-12-05",
+  "scope": "display only for four new global models at regional zoom",
+  "verified_views": 24,
+  "changed_regional_views": 16,
+  "bit_identical_world_views": 8,
+  "unchanged_png_exports": 24,
+  "unchanged_point_values": 24,
+  "browser_profiles": [
+    "mobile",
+    "desktop"
+  ],
+  "frames": [
+    "arpegew pacc 2026120406 102",
+    "aifsw pacc 2026120412 24",
+    "aigfsw pacc 2026120406 96",
+    "jmag pacc 2026120400 12"
+  ],
+  "original_html_sha256": "a9edcbcfb7f32bf7b45d2e62601afbe785b03a56034b4450314f28391bbf66ef",
+  "live_html_sha256": "a327bce6423788758954ddfe531b1938e88776f12d61d8f7b744a9c9b938c9a8"
+}

@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'), assert=require('node:assert/strict');
+const vote=vm.runInNewContext(fs.readFileSync('crisp-region.js','utf8')+'\ncrispVote');
+const a=0xff005010,b=0xff0065f5,dry=0xfff0f0f0;
+assert.equal(vote(a,a,a,a,.125,.333,.15,dry),a);
+assert.equal(vote(0,a,0,a,.4,.9,.12,dry),0);
+assert.equal(vote(0,a,0,a,.6,.9,.12,dry),a);
+assert.equal(vote(dry,a,a,dry,.49,.49,.15,dry),dry);
+assert.equal(vote(dry,a,a,dry,.51,.49,.15,dry),a);
+assert.equal(vote(a,b,a,b,.25,.15,.10,dry),a);
+assert.notEqual(vote(a,b,a,b,.49,.1,.10,dry),a);
+assert.equal(vote(a,b,a,b,.75,.9,.10,dry),b);
+console.log('8 checks: constant classes, exact no-data footprint, dry/wet side, and narrow antialias.');

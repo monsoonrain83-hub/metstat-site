@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa"><head><meta charset="utf-8"><title>Atlas test fixture</title></head>
+<body><main id="caApp"><button id="caAsideTgl"></button><aside id="caAside"></aside><aside id="caAside2"><h2>نقشه و پهنه‌بندی</h2></aside>
+<div id="caEmpty"><h3></h3><div></div></div>
+<article id="caCards"><p id="user-note">استان</p><p id="scientific-result">41.2 mm</p></article>
+</main><div id="outside"><p>استان</p></div>
+<pre id="result">NOT_RUN</pre>
+<script>
+window.CQC_LAYERS={ostan:[{p:{name:"فارس",en:"Fars"}}]};
+let filtered="", sync=0;
+function caSync(){sync++;}
+function caBuildUI(){
+  document.getElementById("caAside").innerHTML='<h2>ایستگاه‌ها</h2><label>استان<select id="caOst"><option value="">همهٔ استان‌ها</option><option>فارس</option><option>نام ناشناخته</option></select></label><label>جست‌وجوی نام<input id="caQ" value="سینوپتیک" placeholder="مثلاً شیراز"></label><label>رنگ‌بندی (Colorbar)<select id="caPalSel"><option value="">پیش‌فرض اطلس (خودکار)</option><option value="ms_radar_olive">اختصاصی MetStat</option></select></label><select id="caPar"><option value="prcp">بارش</option></select><div id="caList"><label>سینوپتیک</label></div><button id="choice">انتخاب همهٔ فهرست</button>';
+  const ost=document.getElementById("caOst");
+  ost.selectedIndex=1;
+  ost.onchange=()=>{filtered=ost.value;};
+  document.getElementById("caPalSel").selectedIndex=1;
+  document.getElementById("choice").onclick=()=>{document.getElementById("choice").dataset.click="yes";};
+}
+</script>
+<script src="../web/assets/metstat-atlas-locale.js"></script>
+<script>
+const el=id=>document.getElementById(id);
+const check=(ok,label)=>{if(!ok)throw new Error(label);};
+function lang(code){document.documentElement.lang=code;document.dispatchEvent(new CustomEvent("langchange",{detail:code}));}
+try {
+  caBuildUI();
+  const ost=el("caOst"), pal=el("caPalSel"), q=el("caQ"), choice=el("choice"), first=ost.options[1], initialSync=sync;
+  check(first.text==="فارس"&&ost.value==="فارس","FA province baseline");
+  lang("en");
+  check(el("caEmpty").querySelector("h3").textContent==="Station climate atlas","EN empty title");
+  check(first.text==="Fars"&&ost.value==="فارس"&&filtered==="فارس","EN display must retain Persian key");
+  check(ost.options[2].text==="نام ناشناخته"&&pal.value==="ms_radar_olive"&&pal.options[1].text==="MetStat Exclusive","unknown geography and stable palette identity");
+  check(q.value==="سینوپتیک"&&q.placeholder==="e.g. Shiraz"&&sync===initialSync+1,"user input and native sync");
+  check(el("caList").textContent==="سینوپتیک"&&el("outside").textContent==="استان"&&el("scientific-result").textContent==="41.2 mm","scope is limited");
+  check(el("caAside2").querySelector("h2").textContent==="Map and zoning","secondary panel");
+  choice.click();
+  check(choice.dataset.click==="yes"&&choice.textContent==="Select all listed","existing button handler");
+  lang("fa");
+  check(el("caOst")===ost&&first.text==="فارس"&&pal.options[1].text==="اختصاصی MetStat"&&q.placeholder==="مثلاً شیراز","round trip");
+  check(el("caAside2").querySelector("h2").textContent==="نقشه و پهنه‌بندی","secondary panel round trip");
+  lang("en");lang("en");lang("fa");
+  check(choice.querySelectorAll("span").length===1&&choice.textContent==="انتخاب همهٔ فهرست","no repeated wrapping");
+  el("caApp").hidden=true;
+  const hiddenSync=sync;
+  lang("en");
+  check(sync===hiddenSync,"hidden Atlas must not rebuild the list");
+  el("caApp").hidden=false;
+  caBuildUI();
+  check(el("caOst").selectedOptions[0].text==="Fars"&&el("caOst").value==="فارس","late render in EN");
+  el("result").textContent="ATLAS_LOCALE_PASS";
+} catch (error) {el("result").textContent="ATLAS_LOCALE_FAIL: "+error.message;}
+</script>
+</body></html>

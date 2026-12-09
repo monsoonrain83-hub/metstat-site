@@ -1,0 +1,30 @@
+name: MetStat public frontend integrity audit
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/audit-frontend-integrity.py
+      - tests/test_frontend_integrity.py
+      - .github/workflows/frontend-integrity-audit.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_frontend_integrity.py -v
+      - name: Verify live asset integrity (read-only; no deployment)
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 scripts/audit-frontend-integrity.py
+      - name: Save public integrity evidence
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-integrity-report
+          path: frontend-integrity.json
+          if-no-files-found: warn
+          retention-days: 7

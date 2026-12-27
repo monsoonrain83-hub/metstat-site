@@ -1,0 +1,1 @@
+globalThis.__METSTAT_AVA_ALI_WEATHER_TEXT=true;

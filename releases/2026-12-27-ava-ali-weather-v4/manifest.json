@@ -1,0 +1,63 @@
+{
+  "scope": "Ava Ali Persian weather pronunciation live release: exact public custom/build entry assets only. Existing third-party/runtime bundles not mirrored by this commit; no private audio or credentials.",
+  "public_route": "https://wtafkik.ir/ava-studio/voice",
+  "live_test": {
+    "mode": "guest Ali engine, Tiny also visible; manager Gemini and Cilla absent",
+    "length_seconds": 4.5162916667,
+    "sample_rate": 24000,
+    "channels": 1,
+    "frames": 108391,
+    "clipped": 0,
+    "sha256": "f8b0e1f236f73463b29729661e20593979acf44477e3ab65c2ee86b01d7801bb"
+  },
+  "files": [
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/ali-weather-text-bbba64a7cd57d8df.js",
+      "sha256": "bbba64a7cd57d8df0870b5501321ec943c1749a24f76d30505088fef20a6f164",
+      "bytes": 3259,
+      "gitblob": "609fe7031d1fa8a5f741ab8e1cead73acb2fe9cb"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/aliVoice-C5j4RKbd.js",
+      "sha256": "b8d10d9c88164d38bd806e35e1bf8d596f2dace9163312dfa9919535755e972a",
+      "bytes": 1875,
+      "gitblob": "c6b7e33b9d74592d4d6079bbb5bdf619d1452bcf"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/aliVoice.worker-DJD6QNiG.js",
+      "sha256": "469a03d3d91b2652c4a621ab600c33fa8af15a7a69b1047087a87369db76b1fc",
+      "bytes": 4760,
+      "gitblob": "7b23597fce16c28cf241c30920fd8084251b1322"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/App-BvOrZKP9.js",
+      "sha256": "6b3a32260f1e362e5e79b5ab99bd3fb986d8497aac3e07782144bbabd202ce0d",
+      "bytes": 160222,
+      "gitblob": "32a090b9073f4de591fffa62b91298b463d57304"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/index-u6UsWJs5.js",
+      "sha256": "ced7ba9ddbf6d5bab8f2222ef8df9165698c3d557094e4a9c46b020f4ae90c7d",
+      "bytes": 276376,
+      "gitblob": "bc3c3b0d773ffddaf5dd116b0e12174269811004"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/index-Ccedjob8.css",
+      "sha256": "9a202c32f00014e8ad93a23208ccbc4d577b1280285ff0111594fc8e588d223f",
+      "bytes": 50249,
+      "gitblob": "133274028da278a00be88610d2bb42264e9df614"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/assets-ali-20261226-v4-guarded-weather-off/ali-weather-enable-3aa24c624abdc0d7.js",
+      "sha256": "3aa24c624abdc0d7f6de5d19079ac8a7be75de97ac6b0cb06311a976210cf638",
+      "bytes": 48,
+      "gitblob": "2a9eb063f4417226d2e5a8c838610d919a7bb202"
+    },
+    {
+      "path": "frontend/online/ava-workspace-cilla-v20261208/index.html",
+      "sha256": "292eb31d093413835062dc01e55cbb6375f0f8cf2e4a45efc3e15003a35afb9a",
+      "bytes": 1400,
+      "gitblob": "cba8d80528bbc42eef2b68ee94ec9571cd34f524"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+/* The global Ava navigation is already rendered by the parent. */
+html[data-ms-ava-embed="1"] body>header,html[data-ms-ava-embed="1"] body>nav{display:none!important}

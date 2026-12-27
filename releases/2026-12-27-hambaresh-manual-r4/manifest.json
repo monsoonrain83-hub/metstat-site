@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "Single public UI source, temporary user points only; no station database, credentials or private observations.",
+  "host_path": "/online/station_isohyet_unified_v66.html",
+  "canonical": "https://wtafkik.ir/monitoring-forecast/station-isohyet",
+  "sha256": "4faec4cb2e73d009a98b0f93156f3bc5f817cab92d874934e297fbb98f66665a",
+  "previous_sha256": "baa7689127ba01585dd0fe5dab2d4811c7b07f0c3142b4e452a19f824c78dddb",
+  "bytes": 351673,
+  "verified_at": "2026-12-27T05:24:00Z",
+  "checks": {
+    "live_http200": true,
+    "synthetic_zero_and_optional_elevation": true,
+    "reset_on_reload": true,
+    "manual_admin_batch_zero": true,
+    "default_off": true,
+    "measured_outside_support_disabled": true,
+    "offline_science_tests": 46,
+    "offline_layout_checks_per_width": 56
+  },
+  "remaining": "Measured external observations need independent provenance; no official observations are fabricated."
+}

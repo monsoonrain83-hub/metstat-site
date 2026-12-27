@@ -1,0 +1,18 @@
+[
+  {
+    "folder": "iran-rain-history-v1",
+    "before": "044ec194b5088baad4a0f73684ad3d7b9cb0ba3101b7fa59cf0cf1b89db5ff69",
+    "after": "c8430e77a2a4203de1531c4cbc772e621a0254ffaad90fcb52690ae6e0ee8934",
+    "bytes": 29904,
+    "dataset_count": 2,
+    "scope": "nested source dataset only"
+  },
+  {
+    "folder": "iran-anahita-v1",
+    "before": "028c4fad8270038e46ee1488d11fe593d28b6f4bf628f9d35dba9f8f4c4c9beb",
+    "after": "73c23da035606c18ee5c793bfb2b5a1f54529ae5beb816c5b6177573831899eb",
+    "bytes": 31236,
+    "dataset_count": 2,
+    "scope": "nested source dataset only"
+  }
+]

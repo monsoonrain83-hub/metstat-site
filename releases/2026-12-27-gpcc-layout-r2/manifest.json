@@ -1,0 +1,69 @@
+{
+  "release": "GPCC layout R2",
+  "published_tehran": "2026-12-27 10:04–10:08",
+  "scope": "Public readable source subset only. GPCC-specific route tag, no shared APPI reader or publisher change.",
+  "root": {
+    "path": "frontend/index.html",
+    "sha256": "b2746be802a089a1bfe664250d206feead8f0c43676fbebdb96040fa563aad57",
+    "previous": "980ce21a694e807cab05c20cdb72d07edefa7a956057513265112f67593cd54e",
+    "git": "830a9b713e5847d339ffe031f0d3057ce1ebd615"
+  },
+  "assets": [
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/gpcc-route-activation.js",
+      "sha256": "abfbd794c1fdebf818037c83b32bef60d7f6f5e0dabe77122ebd1438b1ee39dd",
+      "bytes": 10380,
+      "git": "62f7f1b809edf1ea6bdf5d7e81b34f958b3795ff",
+      "mode": "0644"
+    },
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/gpcc-layout.css",
+      "sha256": "1fb5888b0b0334b0c0d19d76f385edfc765de231c11cd1429ba503baeb5576db",
+      "bytes": 4392,
+      "git": "e03bcdabed68e593f94d8e30bbe75defb9497f8c",
+      "mode": "0644"
+    },
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/gpcc-native-export.mjs",
+      "sha256": "46a259e6806928fa342a8fc5c2dccb3d5ff8c6abf05e2ef1f0bf0cba64a3bbb3",
+      "bytes": 10014,
+      "git": "98bff6f396dbee1c40cbc64d663dae009d2752f2",
+      "mode": "0644"
+    },
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/gpcc-export-guard.js",
+      "sha256": "88a21a19249dce8d1be44717eb15c4d19ab1e44a32f846a310c55acbc38581b8",
+      "bytes": 16992,
+      "git": "ce3bf948995b878fb6a753cb53c4b6bc53be71f8",
+      "mode": "0644"
+    },
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/gpcc-palette.mjs",
+      "sha256": "33d8bb93d0127199aec72d0c2b26fb4a781b292060d00071f328a96930b7a28d",
+      "bytes": 6252,
+      "git": "d61608c28a766793531b5730b2b27614fd1e02bd",
+      "mode": "0644"
+    },
+    {
+      "path": "frontend/online/climate-gpcc-layout-r2/.htaccess",
+      "sha256": "177f97b62a9f417e301a51442f92a23e2a900e45523acf131acd71e9f68359a0",
+      "bytes": 37,
+      "git": "dbe96dbb52e50d4c798cd69176e26496453a4d27",
+      "mode": "0644"
+    }
+  ],
+  "validation": {
+    "rootHttp": 200,
+    "assetPublicGet": "5/5 exact SHA256, JS/CSS correct MIME, nosniff",
+    "legacyUi": "Live Fars 2025 map rendered, subnavigation top and map left/control right, no duplicate subnavigation; source follows map.",
+    "nativeProvince": "Fars 2025 182 valid, 198 outside, zero missing",
+    "netcdf": {
+      "bytes": 10404,
+      "sha256": "8b20c212fa717a50a8831e0481726952a6a55c755175531b34f667f4ecbbdd80",
+      "max_difference_mm": 0,
+      "reference": "Independent full-year verified GPCC R1 NetCDF exact values, province mask exact"
+    }
+  },
+  "unchanged_reader": "c7d2c89860f4784ed7dd7c042c1c92375363a8082e8fba59ada40853827607a5",
+  "rollback": "previous root only, R1 assets retained"
+}

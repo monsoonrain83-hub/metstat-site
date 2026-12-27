@@ -1,0 +1,51 @@
+/* GPCC-only native layout. Existing fixed desktop/mobile viewport remains untouched. */
+html.ms9-active #drMain.ms-gpcc-layout{
+ display:grid!important;grid-template-columns:var(--ms9-sidebar-width,328px) minmax(0,1fr)!important;
+ grid-template-rows:auto auto auto!important;grid-auto-rows:auto!important;align-items:start!important;align-content:start!important;gap:10px!important;
+}
+html.ms9-active #drMain.ms-gpcc-layout>.dwHead{grid-column:1/-1!important;grid-row:1!important;margin:0!important}
+html.ms9-active #drMain.ms-gpcc-layout>.dwHead h2{margin:0 0 3px!important}
+html.ms9-active #drMain.ms-gpcc-layout>.dwHead p{margin:0!important}
+html.ms9-active #drMain.ms-gpcc-layout>.dwTabs{
+ grid-column:1/-1!important;grid-row:2!important;position:static!important;top:auto!important;display:flex!important;
+ flex-flow:row wrap!important;align-items:center!important;align-content:start!important;gap:5px!important;
+ padding:6px!important;border:1px solid #cbdce8!important;border-radius:9px!important;background:#f8fbfd!important;margin:0!important;
+}
+html.ms9-active #drMain.ms-gpcc-layout>.dwTabs button{
+ flex:0 0 auto!important;white-space:nowrap!important;min-height:30px!important;padding:5px 9px!important;line-height:1.25!important;margin:0!important;
+}
+html.ms9-active #drMain.ms-gpcc-layout>.dwPanel{
+ display:block!important;grid-column:1!important;grid-row:3!important;align-self:start!important;min-width:0!important;margin:0!important;
+}
+html.ms9-active #drMain.ms-gpcc-layout>.dwPanel>.dwCtl{
+ display:grid!important;grid-column:auto!important;grid-row:auto!important;grid-template-columns:minmax(0,1fr)!important;align-content:start!important;min-width:0!important;gap:5px!important;margin:0!important;
+}
+html.ms9-active #drMain.ms-gpcc-layout>#msGPCCOutput{
+ display:flex!important;flex-direction:column!important;grid-column:2!important;grid-row:3!important;align-self:start!important;
+ min-width:0!important;gap:8px!important;margin:0!important;overflow:visible!important;
+}
+#drMain.ms-gpcc-layout #msGPCCNativeExport{margin:0!important;padding:9px!important;min-width:0!important;max-width:100%!important}
+#drMain.ms-gpcc-layout #msGPCCNativeExport h3{font-size:15px!important;margin:0 0 7px!important}
+#drMain.ms-gpcc-layout #msGPCCQuickControls{
+ display:grid!important;grid-template-columns:minmax(92px,1fr) minmax(92px,1fr) repeat(4,minmax(58px,1fr))!important;
+ gap:5px!important;align-items:stretch!important;min-width:0!important;
+}
+#drMain.ms-gpcc-layout #msGPCCQuickControls :is(select,button){width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important;white-space:nowrap!important;padding:5px 6px!important;min-height:32px!important}
+#drMain.ms-gpcc-layout #msGPCCNativeExport [role=status]{margin:5px 0 0!important;text-align:start!important}
+#drMain.ms-gpcc-layout #msGPCCNativeExport [role=status]:empty{display:none!important}
+#drMain.ms-gpcc-layout #msGPCCMapCard{display:flex!important;flex-direction:column!important;gap:6px!important;min-width:0!important;padding:9px!important;margin:0!important}
+#drMain.ms-gpcc-layout #msGPCCMapCard :is(#drStatus,#drCards,#msGPCCPreview){min-width:0!important;max-width:100%!important;margin:0!important;grid-column:auto!important;grid-row:auto!important}
+#drMain.ms-gpcc-layout #msGPCCMapCard :is(#drStatus,#drCards,#msGPCCPreview):empty{display:none!important}
+#drMain.ms-gpcc-layout #msGPCCPreview canvas{display:block;max-width:100%;height:auto;margin:auto}
+#drMain.ms-gpcc-layout #msGPCCSource{border-top:1px solid #cbdce8;padding:7px 2px 0;margin:0;min-width:0;text-align:start;line-height:1.4}
+#drMain.ms-gpcc-layout #msGPCCSource :is(p,#gpInfo){margin:2px 0!important;padding:0!important;overflow-wrap:anywhere}
+#drMain.ms-gpcc-layout #msGPCCNotes{margin:0!important;padding:7px 10px!important;min-width:0!important}
+#drMain.ms-gpcc-layout #msGPCCNotes summary{cursor:pointer;font-weight:600;line-height:1.4}
+#drMain.ms-gpcc-layout #msGPCCNotes p{margin:6px 0!important;line-height:1.55}
+@media(max-width:1050px){
+ html.ms9-active #drMain.ms-gpcc-layout{grid-template-columns:minmax(250px,31%) minmax(0,1fr)!important;gap:7px!important}
+ html.ms9-active #drMain.ms-gpcc-layout>.dwTabs button{font-size:12px!important;padding:4px 7px!important}
+}
+@media(max-width:780px){
+ #drMain.ms-gpcc-layout #msGPCCQuickControls{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}

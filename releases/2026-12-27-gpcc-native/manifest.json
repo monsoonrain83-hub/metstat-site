@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "scope": "Public readable-source subset of the deployed MetStat GPCC native amount export, not full host mirror or deploy automation. No raw data or credentials.",
+  "status": "live_verified_partial_feature",
+  "verified_at": "2026-12-27T05:14:00Z",
+  "canonical": "https://wtafkik.ir/climate-analytics/gpcc",
+  "base_root_sha256": "65842168357303afd3f5c647321a63c516d532c4e38cb68266349948b2f52f40",
+  "live_root_sha256": "980ce21a694e807cab05c20cdb72d07edefa7a956057513265112f67593cd54e",
+  "active_model_reader_sha256": "c7d2c89860f4784ed7dd7c042c1c92375363a8082e8fba59ada40853827607a5",
+  "files": [
+    {
+      "repo_path": "frontend/index.html",
+      "host_path": "/index.html",
+      "bytes": 272735,
+      "sha256": "980ce21a694e807cab05c20cdb72d07edefa7a956057513265112f67593cd54e"
+    },
+    {
+      "repo_path": "frontend/online/climate-gpcc-review/gpcc-route-activation.js",
+      "host_path": "/online/climate-gpcc-review/gpcc-route-activation.js",
+      "bytes": 5496,
+      "sha256": "0a2abe8b115bf8ba0f6803d82561788493a5c7990e6997e4939108842017ac53"
+    },
+    {
+      "repo_path": "frontend/online/climate-gpcc-review/gpcc-native-export.mjs",
+      "host_path": "/online/climate-gpcc-review/gpcc-native-export.mjs",
+      "bytes": 7039,
+      "sha256": "f50663f56d52f4ccd3356611461e8e22c6441fae5f35417530aac0e45449a54d"
+    },
+    {
+      "repo_path": "frontend/online/climate-gpcc-review/gpcc-export-guard.js",
+      "host_path": "/online/climate-gpcc-review/gpcc-export-guard.js",
+      "bytes": 16992,
+      "sha256": "88a21a19249dce8d1be44717eb15c4d19ab1e44a32f846a310c55acbc38581b8"
+    },
+    {
+      "repo_path": "frontend/online/climate-gpcc-review/gpcc-palette.mjs",
+      "host_path": "/online/climate-gpcc-review/gpcc-palette.mjs",
+      "bytes": 6252,
+      "sha256": "33d8bb93d0127199aec72d0c2b26fb4a781b292060d00071f328a96930b7a28d"
+    },
+    {
+      "repo_path": "frontend/online/climate-gpcc-review/.htaccess",
+      "host_path": "/online/climate-gpcc-review/.htaccess",
+      "bytes": 37,
+      "sha256": "177f97b62a9f417e301a51442f92a23e2a900e45523acf131acd71e9f68359a0"
+    }
+  ],
+  "verification": {
+    "http200_js_nosniff": true,
+    "folder_htaccess_http403": true,
+    "root_exact": true,
+    "annual_2025": {
+      "selected": 5712,
+      "valid": 5376,
+      "missing": 336,
+      "csv_sha256": "fac79bb58126fa1c64f9f2609fc11ff32ca384da680def111c5aba2b99a001c1",
+      "netcdf_sha256": "4a6527e740ceeaeccea71e88769d32a28420a2ed685718f57d913c08e1e247fa",
+      "png_sha256": "b8e82b64dce419d24b3fb37be9c49661a26c9d0a14c0fc6094e0314e2152d2f6",
+      "png_dimensions": [
+        1800,
+        1400
+      ],
+      "csv_nc_byte_match_independent_fixture": true
+    }
+  },
+  "data_source": {
+    "doi": "10.5676/DWD_GPCC/MONTHLY_V2025_025",
+    "license": "CC BY 4.0 public gridded DWD location-based data; source attribution required; third-party content excluded",
+    "native_resolution_degrees": 0.25,
+    "processing": "Rectangular grid-cell centers, 0.1 mm rounding, monthly or calendar annual complete 12 months; no station data redistribution, no interpolation or elevation correction."
+  },
+  "remaining": "Exact provincial mask, additional layers, palette refinements, remaining site's source mirror. Existing production deployment workflow unchanged. Prior exact root retained locally for rollback."
+}

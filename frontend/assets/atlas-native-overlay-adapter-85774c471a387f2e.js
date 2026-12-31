@@ -1,0 +1,27 @@
+/* Archived native atlas review adapter; not live/publication authorization.
+ * It shares only optional geography drawing, never scientific grid or statistics. */
+import {ids,defaults,normalized,drawProjectedLayers,viewFromTransform} from './atlas-overlay-shared-v2-29f5352da21dd2bc.js';
+import {loadExistingGeography} from './atlas-geometry-loader-e1e19f08f197657a.js';
+const names={province:'استان',county:'شهرستان',city:'نقاط شهری',lake:'دریاچه',river:'رودخانه',sea:'دریا'};
+const sourceCredit='Geo: MetStat archive · GeoNames CC BY 4.0 · © OpenStreetMap contributors (ODbL)';
+export function bindNativeAtlasOverlays({scheduleDraw}){
+ const raw=defaults();raw.province.enabled=true;raw.province.width=.7;
+ let geo=null,geoKey=null,loadTask=null,failed=false,revision=0,last=null,provinceCacheSource=null,provinceCacheGeo=null,provinceCache=null;
+ const side=document.querySelector('.atlas-controls-sidebar');if(!side)throw Error('Archived atlas right-panel control mount missing');
+ const det=document.createElement('details');det.id='ms-atlas-overlay-controls';det.className='panel';det.style.padding='10px';det.innerHTML='<summary>لایه‌های نقشه و لیبل‌ها</summary><p style="font-size:11px;line-height:1.55;color:#45626d">برچسب در زوم مناسب، بدون تغییر داده. خطوط استان از مرزهای همین اطلس هستند.</p>';
+ const credit=document.createElement('p');credit.dir='ltr';credit.lang='en';credit.style.cssText='font-size:10px;overflow-wrap:anywhere;line-height:1.4;color:#45626d';credit.textContent=sourceCredit;credit.hidden=true;
+ const status=document.createElement('p');status.id='ms-atlas-overlay-status';status.setAttribute('role','status');status.style.cssText='font-size:11px;color:#176f9f';
+ for(const id of ids){const f=document.createElement('fieldset');f.style.cssText='margin:5px 0;padding:5px;border:1px solid #d5e0e8;min-width:0;border-radius:6px;';f.innerHTML=`<legend style="font-weight:700;font-size:12px">${names[id]}</legend><div style="display:flex;flex-wrap:wrap;gap:3px 7px;align-items:center;font-size:11px"><label><input id="ms-${id}-enabled" type="checkbox" ${raw[id].enabled?'checked':''}> لایه</label><label><input id="ms-${id}-labels" type="checkbox"> لیبل</label><label>ضخامت <input id="ms-${id}-width" style="width:50px" type="number" min=".25" max="4" step=".05" value="${raw[id].width}"></label><label>سایز <input id="ms-${id}-font" style="width:49px" type="number" min="9" max="24" step=".5" value="${raw[id].font}"></label><label>وزن <select id="ms-${id}-weight" style="width:65px;height:26px;margin:0;padding:2px"><option>400</option><option>500</option><option>600</option><option>700</option></select></label></div>`;det.append(f);f.querySelector(`#ms-${id}-weight`).value=raw[id].weight;
+ }
+ det.append(credit,status);side.append(det);
+ const settings=()=>normalized(Object.fromEntries(ids.map(k=>[k,{enabled:det.querySelector(`#ms-${k}-enabled`).checked,labels:det.querySelector(`#ms-${k}-labels`).checked,width:Number(det.querySelector(`#ms-${k}-width`).value),font:Number(det.querySelector(`#ms-${k}-font`).value),weight:Number(det.querySelector(`#ms-${k}-weight`).value)}])));
+ const extra=(s=settings())=>s.province.enabled&&s.province.labels||ids.some(k=>k!=='province'&&s[k].enabled);
+ const needed=(s=settings())=>ids.filter(k=>k!=='province'&&s[k].enabled);
+ const key=()=>needed().join('|');const dataReady=()=>geo!==null&&geoKey===key();
+ async function ensure(){const wanted=key();if(dataReady())return geo;if(loadTask?.key===wanted)return loadTask.promise;failed=false;status.textContent='در حال بارگیری لایه‌های جغرافیایی…';const task={key:wanted};task.promise=loadExistingGeography(needed()).then(data=>{if(key()===wanted){geo=data;geoKey=wanted;revision++;}return data;}).catch(e=>{if(key()===wanted){failed=true;status.textContent='لایه تأیید نشد؛ نقشه اصلی محفوظ است.';}throw e;}).finally(()=>{if(loadTask===task)loadTask=null;});loadTask=task;return task.promise;}
+ det.addEventListener('change',()=>{revision++;if(extra()){credit.hidden=needed().length===0;ensure().then(()=>{if(dataReady())status.textContent='لایه‌های تأییدشده آماده‌اند.';scheduleDraw();}).catch(()=>scheduleDraw());}else{credit.hidden=true;status.textContent='';}scheduleDraw();});
+ function geography(boundaries){if(provinceCacheSource!==boundaries||provinceCacheGeo!==geo){const province=boundaries.features.filter(f=>f.properties.id!=='IR').map(f=>({p:{name:f.properties.name,en:f.properties.en},g:f.geometry.coordinates}));if(province.length!==31||province.some(f=>!Array.isArray(f.g)))throw Error('Original province geometry unavailable');provinceCache={...geo,province};provinceCacheSource=boundaries;provinceCacheGeo=geo;}return provinceCache;}
+ return {provinceEnabled:()=>settings().province.enabled,provinceFactor:()=>settings().province.width/.7,pose:()=>JSON.stringify([settings(),revision,dataReady(),failed]),canExport:()=>!extra()||dataReady(),hasCredit:()=>extra()&&dataReady()&&needed().length>0,credit:sourceCredit,
+  paint(c,t,boundaries,region){const s=settings();if(!extra(s)||!dataReady()){last=null;return null;} // Existing province lines are drawn by original mapPaint; common core only labels them.
+   const view=viewFromTransform(t),focus=region!=='IR'?boundaries.features.find(f=>f.properties.id===region)?.geometry.coordinates:null;last=drawProjectedLayers(c,view,geography(boundaries),s,{skipProvinceStroke:true,detail:region!=='IR'?'province':'auto',focus});return last;},get report(){return last},get ready(){return dataReady()},get failed(){return failed},settings};
+}

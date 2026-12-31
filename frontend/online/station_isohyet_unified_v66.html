@@ -333,10 +333,10 @@ function msRainValue(raw){
 }
 function headerRows(rows){
  if(!rows.length)return [];
- const aliasesName=['station','name','station_name','نام','ایستگاه','نام ایستگاه'], aliasesRain=isoRain()?['precip','rain','precip_mm','precipitation','بارش','مقدار بارش','mm','rainfall','rainfall mm','precipitation mm','بارش میلی متر','مقدار بارش میلی متر']:[...isoActualField().headers,...(isoUseArchive()&&isoType()!=='temperature_anomaly'?['rain','precip_mm','precipitation','بارش','mm']:[]),'value','مقدار'];
+ const aliasesName=['station','name','station_name','نام','ایستگاه','نام ایستگاه'], aliasesRain=isoRain()?['precip','rain','precip_mm','precipitation','بارش','مقدار بارش','mm','rainfall','rainfall mm','precipitation mm','بارش میلی متر','مقدار بارش میلی متر']:[...isoActualField().headers,...(rainArchiveMode()?['rain','precip_mm','precipitation','بارش','mm']:[]),'value','مقدار'];
  let at=-1,h=[],name=-1,pr=-1;
  for(let i=0;i<Math.min(rows.length,25);i++){
-  h=rows[i].map(key); name=h.findIndex(x=>aliasesName.some(z=>x===key(z)));pr=isoRain()?h.findIndex(x=>['بارش اخیر','بارندگی اخیر','recent rain','recent_rain','بارش سامانه'].some(z=>x===key(z))):-1;if(pr<0)pr=h.findIndex(x=>aliasesRain.some(z=>x===key(z)));if(name>=0&&pr>=0){at=i;break;}
+  h=rows[i].map(key); name=h.findIndex(x=>aliasesName.some(z=>x===key(z)));pr=isoRain()?h.findIndex(x=>['بارش اخیر','بارندگی اخیر','recent rain','recent_rain','بارش سامانه'].some(z=>x===key(z))):-1;if(pr<0)pr=h.findIndex(x=>aliasesRain.some(z=>x===key(z)));if(name>=0&&pr>=0){at=i;break;}if(name>=0&&humidityArchiveMode())throw Error('ستون مقدار رطوبت نسبی برای این جدول لازم است؛ ستون بارش یا دما قابل استفاده نیست.');
  }
  if(at<0)return null;
  const id=(...a)=>h.findIndex(x=>a.some(z=>x===key(z))),prov=id('province','ostan','استان'),countyCol=id('county','shahrestan','شهرستان','نام شهرستان'),lat=id('lat','latitude','عرض','عرض جغرافیایی'),lon=id('lon','longitude','طول','طول جغرافیایی');

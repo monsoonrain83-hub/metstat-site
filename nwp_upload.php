@@ -1497,7 +1497,7 @@ if ($a === 'begin') {
         manifest(true);
         // Prune only once the new catalog is committed, under the same model lock.
         // Unknown, future and separately published archives are not cleanup candidates.
-        if ($previousComplete && !in_array($model, NWP_DROP(), true)) {
+        if ($previousComplete && !in_array($model,['gem','mm'],true) && !in_array($model, NWP_DROP(), true)) {
             $archiveMax = 64 * 1048576;
             foreach (glob("$MD/20*/state.json") ?: [] as $old) {
                 $dir = dirname($old); $id = basename($dir);
@@ -1641,9 +1641,105 @@ if ($a === 'put') {
     flock($lock, LOCK_UN); if (count($S['items']) % 20 === 1) manifest();
     jout(['ok' => true, 'done' => count($S['items'])]);
 }
-if ($a === 'sync') { $pg = nwp_purge(); manifest(true); jout(['ok' => true, 'purged' => $pg]); }
+// Retention is based on *published usable* cycles, not a status string which
+// may stay "downloading" on interrupted or incremental workers. Caller owns
+// the existing model lock; scope deliberately restricted to GEM and MM.
+function ms_two_run_state(string $file,string $run): ?array {
+    if (!ms14_run($run)||!is_file($file)||is_link($file)||is_link(dirname($file))) return null;
+    $raw=@file_get_contents($file,false,null,0,64*1048576+1);
+    if ($raw===false||strlen($raw)>64*1048576) return null;
+    $s=json_decode($raw,true,128);
+    return is_array($s)&&($s['run']??null)===$run&&is_array($s['items']??null)&&!array_key_exists('publisher',$s)?$s:null;
+}
+function ms_two_run_has_raster(string $dir,string $model,string $run,array $state,array $rows): bool {
+    if (!$state['items']||!is_dir($dir)||is_link($dir)||!$rows) return false;
+    // Find a real, advertised, non-versioned primary map. Versioned-only
+    // cycles are deliberately HOLD rather than guessing an immutable URL.
+    foreach ($rows as $r) {
+        if (!is_array($r)||($r['m']??null)!==$model||isset($r['sv'])||isset($r['tv'])) continue;
+        $rgn=$r['r']??null; $pid=$r['p']??null; $valid=$r['v']??null;
+        if (!is_string($rgn)||!in_array($rgn,['me','iran','fars','eu'],true)||!is_string($pid)||!preg_match('~^[a-zA-Z0-9]{1,11}$~D',$pid)||!ms14_run($valid)||$valid<$run) continue;
+        $file=$rgn.'/'.$pid.'_'.$valid.(($r['x']??null)==='webp'?'.webp':'.png');
+        $item=$state['items'][$file]??null;
+        if (!is_array($item)||($item['r']??null)!==$rgn||($item['p']??null)!==$pid||($item['v']??null)!==$valid||(int)($item['s']??-1)!==(int)($r['s']??-2)||array_key_exists('sv',$item)||array_key_exists('tv',$item)) continue;
+        $p=$dir.'/'.$file;
+        if (!is_file($p)||is_link(dirname($p))||is_link($p)) continue;
+        $size=@filesize($p); if ($size===false||$size<30||$size>16*1048576) continue;
+        $raw=@file_get_contents($p,false,null,0,16*1048576+1);
+        if (is_string($raw)&&strlen($raw)===$size&&ms14_image($raw,($r['x']??null)==='webp')) return true;
+    }
+    return false;
+}
+function ms_two_run_plan(string $model,string $MD,string $run,array $catalog): array {
+    if (!in_array($model,['gem','mm'],true)||!ms14_run($run)||basename($MD)!==$model||is_link($MD)||!is_dir($MD)) return [];
+    if (in_array($model,NWP_DROP(),true)) return [];
+    $m=$catalog['models'][$model]??null; $prev=$m['prev']['run']??null;
+    if (!is_array($m)||($m['run']??null)!==$run||!ms14_run($prev)||$prev>=$run||!is_array($catalog['items']??null)||!is_array($catalog['items_prev']??null)) return [];
+    $dirs=glob("$MD/20*",GLOB_ONLYDIR);
+    if ($dirs===false||count($dirs)<3||count($dirs)>256) return [];
+    $valid=[];
+    foreach($dirs as $dir){$id=basename($dir);if(ms14_run($id)){if(is_link($dir)||$id>$run)return []; $valid[$id]=$dir;}}
+    krsort($valid,SORT_STRING); $keys=array_keys($valid);
+    if (count($keys)<3||(string)$keys[0]!==$run||(string)$keys[1]!==$prev) return [];
+    $s=ms_two_run_state("$MD/state.json",$run); $p=ms_two_run_state("$MD/$prev/state.json",$prev);
+    if (!$s||!$p||!ms_two_run_has_raster("$MD/$run",$model,$run,$s,$catalog['items'])||!ms_two_run_has_raster("$MD/$prev",$model,$prev,$p,$catalog['items_prev'])) return [];
+    $old=[];
+    foreach(array_slice($valid,2,null,true) as $id=>$dir){
+        // Leave unknown ownership, orphan/staged runs and independent world
+        // publishers untouched. This intentionally does not delete a symlink.
+        if(ms_two_run_state("$dir/state.json",(string)$id)!==null) $old[]=$dir;
+    }
+    return $old;
+}
+// Delete descendants before the archive ownership marker. An interrupted
+// or failed traversal keeps state.json, allowing the next sync to retry it.
+// Caller continues to hold the existing model and manifest locks.
+function ms_two_run_remove_owned_archive(string $dir): bool {
+    $run=basename($dir); $marker=$dir.'/state.json';
+    ms14_path($dir);
+    if(ms_two_run_state($marker,$run)===null) return false;
+    try {
+        $files=new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir,FilesystemIterator::SKIP_DOTS),RecursiveIteratorIterator::CHILD_FIRST);
+        foreach($files as $f){
+            $path=$f->getPathname();
+            if($path===$marker) continue;
+            // Do not follow directory symlinks; unlink the link itself.
+            if($f->isLink()||!$f->isDir()){if(!@unlink($path))return false;}
+            elseif(!@rmdir($path)) return false;
+        }
+    } catch(UnexpectedValueException $e){return false;}
+    // Never remove the marker while any payload descendant persists.
+    clearstatcache(true,$marker);
+    if(@scandir($dir)!==['.','..','state.json']||ms_two_run_state($marker,$run)===null) return false;
+    // At this point a crash between unlink and rmdir can only leave an empty
+    // directory, not an unowned archive with surviving data.
+    if(!@unlink($marker))return false;
+    return @rmdir($dir);
+}
+function ms_two_run_after_sync(string $model,string $MD,string $run): int {
+    global $NWP,$DATA;
+    // Model lock is already held by sync/end dispatch. Use the existing
+    // manifest lock in the same order as atomic terrain/GEM paths.
+    $ml=ms_p0_lock("$NWP/.mlock");
+    try {
+        manifest(true,$ml);
+        $catalog=jload("$DATA/manifest.json",null);
+        if (!is_array($catalog)) return 0;
+        $old=ms_two_run_plan($model,$MD,$run,$catalog);$n=0;
+        foreach($old as $dir){
+            ms_two_run_remove_owned_archive($dir);
+            clearstatcache(true,$dir);
+            if(!is_dir($dir)){$n++; logl("pruned two-run archive $model/".basename($dir));}
+            else logl("deferred two-run archive $model/".basename($dir));
+        }
+        return $n;
+    } finally { flock($ml,LOCK_UN); fclose($ml); }
+}
+
+if ($a === 'sync') { $pg = nwp_purge(); if (in_array($model,['gem','mm'],true)&&$run===$S['run']) { $ret=ms_two_run_after_sync($model,$MD,$run); jout(['ok'=>true,'purged'=>$pg,'retained_pruned'=>$ret]); } manifest(true); jout(['ok' => true, 'purged' => $pg]); }
 if ($a === 'end') {
     if ($run === $S['run']) { $S['status'] = 'complete'; $S['ended'] = gmdate('c'); jsave($SF, $S); logl("پایان $model $run — " . count($S['items']) . ' نقشه'); }
+    if (in_array($model,['gem','mm'],true)&&$run===$S['run']) { $ret=ms_two_run_after_sync($model,$MD,$run); flock($lock,LOCK_UN); jout(['ok'=>true,'retained_pruned'=>$ret]); }
     flock($lock, LOCK_UN); manifest(true); jout(['ok' => true]);
 }
 jout(['error' => 'bad action'], 400);
